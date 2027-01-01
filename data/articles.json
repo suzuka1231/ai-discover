@@ -1,16 +1,319 @@
 {
-  "last_updated": "2027-01-01T05:03:35.381818",
-  "total": 178,
+  "last_updated": "2027-01-01T14:24:32.746830",
+  "total": 177,
   "articles": [
     {
-      "id": "0e450963",
-      "title": "品質の基準を16条のMarkdownにしてLLMレビューに渡したら、核心を突く指摘が増え、条文の当てはめ違いも出た",
-      "description": "TL;DR\n\n品質の決まりを条文の形で Markdown に書き、Git で管理しています。2026年12月24日に、第0層の13条と第1層の16条を CC BY 4.0 で公開しました\n第1層の16条を claude -p に渡し、欠陥を9件仕込んだ架空の報告書を点検さ...",
-      "url": "https://qiita.com/tanabata-kitajima/items/ae76ba3b5e0e237d4c57",
+      "id": "c0248399",
+      "title": "Dataverse for Teams 終了に備える ― Claude Code × Skills for Copilot Studio で進めるチャットボット再構築",
+      "description": "この記事の想定読者\n\nTeams の中で作ったチャットボットやアプリがあり、Dataverse for Teams の終了への対応を考えている方\nCopilot Studio でエージェントを作ったものの、トピックが増えて画面での編集が大変になってきた方\nClaude C...",
+      "url": "https://qiita.com/daizou703/items/4862f871dabdf945b60f",
       "platform": "qiita",
-      "author": "tanabata-kitajima",
-      "time": "3分前",
-      "timestamp": "2027-01-01T05:00:07",
+      "author": "daizou703",
+      "time": "11分前",
+      "timestamp": "2027-01-01T14:13:06",
+      "thumbnail": "data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iODAwIiBoZWlnaHQ9IjU2MCIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj48cmVjdCB3aWR0aD0iODAwIiBoZWlnaHQ9IjU2MCIgZmlsbD0iIzY2NjY2NiIvPjx0ZXh0IHg9IjUwJSIgeT0iNTAlIiBmb250LWZhbWlseT0iQXJpYWwiIGZvbnQtc2l6ZT0iNDgiIGZpbGw9IndoaXRlIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBkeT0iLjNlbSI+QmxvZzwvdGV4dD48L3N2Zz4=",
+      "tags": [
+        "Claude",
+        "Copilot"
+      ],
+      "aiTools": [
+        "claude",
+        "copilot"
+      ]
+    },
+    {
+      "id": "94145ed7",
+      "title": "AIエージェントの送金前に、注文の「100」と取引の「101」を照合する",
+      "description": "AIエージェントが送金を組み立てるとき、「実行できるか」に加えて確認したいのが、依頼された送金と同じかです。 たとえば注文額が100なのに、作られた取引は101。残高が十分で、送金上限が200なら、実行の検査と上限チェックを両方通る可能性があります。それでも、その注文を履行する取引としては不一致です。 この記事では、単純なERC-20送金を題材に、署名前の照合で何を比較するかを整理します。数...",
+      "url": "https://zenn.dev/rinku/articles/ai-agent-order-transaction-match",
+      "platform": "zenn",
+      "author": "tar",
+      "time": "47分前",
+      "timestamp": "2027-01-01T13:36:16",
+      "thumbnail": "data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iODAwIiBoZWlnaHQ9IjU2MCIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj48cmVjdCB3aWR0aD0iODAwIiBoZWlnaHQ9IjU2MCIgZmlsbD0iIzNlYThmZiIvPjx0ZXh0IHg9IjUwJSIgeT0iNTAlIiBmb250LWZhbWlseT0iQXJpYWwiIGZvbnQtc2l6ZT0iNDgiIGZpbGw9IndoaXRlIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBkeT0iLjNlbSI+WmVubjwvdGV4dD48L3N2Zz4=",
+      "tags": [],
+      "aiTools": []
+    },
+    {
+      "id": "53c0d699",
+      "title": "生成AIで作ったWebアプリの公開前セキュリティ検査を作ってみた：SQL・認証認可・依存関係",
+      "description": "生成AIでWebアプリを作りやすくなりましたが、正常に動作することと、安全に公開できることは別です。そこで、ソースコードやHTTPレスポンスヘッダーの簡易チェック、依存ライブラリの既知脆弱性照会、修正の支援をまとめたツールを試作しました。\n今回は検査の仕組み、具体例、実際の...",
+      "url": "https://qiita.com/AI-Site-Inspector/items/9340b40ba153fd663e0b",
+      "platform": "qiita",
+      "author": "AI-Site-Inspector",
+      "time": "1時間前",
+      "timestamp": "2027-01-01T13:18:25",
+      "thumbnail": "data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iODAwIiBoZWlnaHQ9IjU2MCIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj48cmVjdCB3aWR0aD0iODAwIiBoZWlnaHQ9IjU2MCIgZmlsbD0iIzY2NjY2NiIvPjx0ZXh0IHg9IjUwJSIgeT0iNTAlIiBmb250LWZhbWlseT0iQXJpYWwiIGZvbnQtc2l6ZT0iNDgiIGZpbGw9IndoaXRlIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBkeT0iLjNlbSI+QmxvZzwvdGV4dD48L3N2Zz4=",
+      "tags": [],
+      "aiTools": []
+    },
+    {
+      "id": "3c38fa40",
+      "title": "iPhoneで文字を打ちたくなくて、日本語キーボードを自作した",
+      "description": "iPhoneで文字を打ちたくない。 そう思っていたはずなのに、気づけば日本語キーボードを自作していました。最近直しているのは、空白キーの非同期処理です。 MacではメールもメモもAIへの指示も、声で書くことが増えました。iPhoneでも同じように使いたかったんですが、いくつか音声入力アプリを試してみると、録音のために別の画面を開いて戻る操作が気になりました。 欲しかったのは、今書いている画面...",
+      "url": "https://zenn.dev/libart/articles/6053c5908edb69",
+      "platform": "zenn",
+      "author": "fujitani",
+      "time": "1時間前",
+      "timestamp": "2027-01-01T12:42:58",
+      "thumbnail": "data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iODAwIiBoZWlnaHQ9IjU2MCIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj48cmVjdCB3aWR0aD0iODAwIiBoZWlnaHQ9IjU2MCIgZmlsbD0iIzNlYThmZiIvPjx0ZXh0IHg9IjUwJSIgeT0iNTAlIiBmb250LWZhbWlseT0iQXJpYWwiIGZvbnQtc2l6ZT0iNDgiIGZpbGw9IndoaXRlIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBkeT0iLjNlbSI+WmVubjwvdGV4dD48L3N2Zz4=",
+      "tags": [],
+      "aiTools": []
+    },
+    {
+      "id": "c0936046",
+      "title": "5社AI協働の実機デモ動画公開と、Python+SQLite 9/9→v2.2（23/23）実測ガバナンス——異種AI協働の実験報告（6）",
+      "description": "NEXDOOR Works の荒井龍起です。 本稿は連載「異種AI協働の実験記録」の第6回です。 前回（第5回）はこちら：「世界初」より欲しかったのは、AI同士が死角を埋め合う協業だった──異種AI協働の実験報告（5） 姉妹記事（note・研究日誌＆制作裏話編）：NEXDOOR Works / 荒井龍起 note これまで第1回〜第5回では、異なる企業のAIを1つの共有空間（MAGI）で協働...",
+      "url": "https://zenn.dev/nexdoor_works/articles/hetero-ai-verification-cycle-06",
+      "platform": "zenn",
+      "author": "NEXDOOR Works",
+      "time": "1時間前",
+      "timestamp": "2027-01-01T12:39:28",
+      "thumbnail": "data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iODAwIiBoZWlnaHQ9IjU2MCIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj48cmVjdCB3aWR0aD0iODAwIiBoZWlnaHQ9IjU2MCIgZmlsbD0iIzNlYThmZiIvPjx0ZXh0IHg9IjUwJSIgeT0iNTAlIiBmb250LWZhbWlseT0iQXJpYWwiIGZvbnQtc2l6ZT0iNDgiIGZpbGw9IndoaXRlIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBkeT0iLjNlbSI+WmVubjwvdGV4dD48L3N2Zz4=",
+      "tags": [
+        "動画生成"
+      ],
+      "aiTools": []
+    },
+    {
+      "id": "7300edb7",
+      "title": "既存大規模コード（SVN/C++）でAIに「壊さない修正パッチ」を作らせるSKILL設計と品質ゲート",
+      "description": "Claude Code や GitHub Copilot のカスタム SKILL（エージェントへの手順書・ルール定義）を活用する記事は増えています。しかし、その大半は 「新規開発（グリーンフィールド）× TypeScript/Python × GitHub」 を前提としたものです。 一方で、多くの製品開発やエンタープライズ保守の現場は、まったく異なる制約の中にあります。 バージョン管理は S...",
+      "url": "https://zenn.dev/bean_circle_eng/articles/76c4b32131c6cd",
+      "platform": "zenn",
+      "author": "Bean Circle Eng",
+      "time": "1時間前",
+      "timestamp": "2027-01-01T12:38:49",
+      "thumbnail": "data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iODAwIiBoZWlnaHQ9IjU2MCIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj48cmVjdCB3aWR0aD0iODAwIiBoZWlnaHQ9IjU2MCIgZmlsbD0iIzNlYThmZiIvPjx0ZXh0IHg9IjUwJSIgeT0iNTAlIiBmb250LWZhbWlseT0iQXJpYWwiIGZvbnQtc2l6ZT0iNDgiIGZpbGw9IndoaXRlIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBkeT0iLjNlbSI+WmVubjwvdGV4dD48L3N2Zz4=",
+      "tags": [
+        "Claude",
+        "Copilot"
+      ],
+      "aiTools": [
+        "claude",
+        "copilot"
+      ]
+    },
+    {
+      "id": "147a651c",
+      "title": "既存大規模コードでAIに「壊さない修正とレビュー」を任せるSKILL設計実践ガイド",
+      "description": "SVN・Visual Studio・C++などの既存大規模コードベースで、AIエージェントに安全に修正パッチと仕様整合レビューを委譲するためのSKILL設計論。作業分離・文字コード保護・品質ゲート（自己レビュー循環）・パッチ適用検証の汎用テンプレート一式とスクリプト実装、Git/他言語への置き換えガイドを収録。",
+      "url": "https://zenn.dev/bean_circle_eng/books/350857fc3416a7",
+      "platform": "zenn",
+      "author": "Bean Circle Eng",
+      "time": "1時間前",
+      "timestamp": "2027-01-01T12:35:16",
+      "thumbnail": "data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iODAwIiBoZWlnaHQ9IjU2MCIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj48cmVjdCB3aWR0aD0iODAwIiBoZWlnaHQ9IjU2MCIgZmlsbD0iIzNlYThmZiIvPjx0ZXh0IHg9IjUwJSIgeT0iNTAlIiBmb250LWZhbWlseT0iQXJpYWwiIGZvbnQtc2l6ZT0iNDgiIGZpbGw9IndoaXRlIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBkeT0iLjNlbSI+WmVubjwvdGV4dD48L3N2Zz4=",
+      "tags": [],
+      "aiTools": []
+    },
+    {
+      "id": "bbaf3ba3",
+      "title": "正月早々、ClaudeとChatGPTにラップバトルと漫才をやらせてみた",
+      "description": "2027年の元日の朝、音声で話していたClaudeのところへ、音声会話にしたChatGPT（呼び名はチャッピー）を連れてきて、ラップバトルと漫才をやらせてみました。その前座として、Claudeが人間を煽る「煽りタイム」もありました。\nやってみると、「AI同士を声で会話させる...",
+      "url": "https://qiita.com/mooosung/items/225158974fafe614739f",
+      "platform": "qiita",
+      "author": "mooosung",
+      "time": "1時間前",
+      "timestamp": "2027-01-01T12:31:45",
+      "thumbnail": "data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iODAwIiBoZWlnaHQ9IjU2MCIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj48cmVjdCB3aWR0aD0iODAwIiBoZWlnaHQ9IjU2MCIgZmlsbD0iIzY2NjY2NiIvPjx0ZXh0IHg9IjUwJSIgeT0iNTAlIiBmb250LWZhbWlseT0iQXJpYWwiIGZvbnQtc2l6ZT0iNDgiIGZpbGw9IndoaXRlIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBkeT0iLjNlbSI+QmxvZzwvdGV4dD48L3N2Zz4=",
+      "tags": [
+        "Claude",
+        "ChatGPT"
+      ],
+      "aiTools": [
+        "claude",
+        "chatgpt"
+      ]
+    },
+    {
+      "id": "025e2e15",
+      "title": "Git を知らなくても使える agent-native-paper-repo ガイド――「たこつぼ」に入らない研究記録の残し方",
+      "description": "この記事の要点 git コマンドや専門用語を覚える必要はない。操作やファイル整備は AI エージェントに日本語で頼めば済む。 「おれおれ規格のたこつぼ」を避けるため、中身は既存の世界標準＋メモ帳でも開ける素のテキストファイルだけで組んである。 既存論文の整理（Retrofit）と、新規研究を実験ノートから育てる進め方（Native-First）の 2 通りが使える。 人間が意識するのは「最初...",
+      "url": "https://zenn.dev/vitroid/articles/agent-native-paper-repo-guide-2026",
+      "platform": "zenn",
+      "author": "vitroid",
+      "time": "1時間前",
+      "timestamp": "2027-01-01T12:30:10",
+      "thumbnail": "data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iODAwIiBoZWlnaHQ9IjU2MCIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj48cmVjdCB3aWR0aD0iODAwIiBoZWlnaHQ9IjU2MCIgZmlsbD0iIzNlYThmZiIvPjx0ZXh0IHg9IjUwJSIgeT0iNTAlIiBmb250LWZhbWlseT0iQXJpYWwiIGZvbnQtc2l6ZT0iNDgiIGZpbGw9IndoaXRlIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBkeT0iLjNlbSI+WmVubjwvdGV4dD48L3N2Zz4=",
+      "tags": [],
+      "aiTools": []
+    },
+    {
+      "id": "0824f80e",
+      "title": "社員約90人の会社が約600時間を減らした順序 ― AIが提案し、人が決め、承認済みだけをつなぐ",
+      "description": "社員約90人の会社が、依頼処理をAIでつないで約600時間を減らした。 市場調査のメモに残した事例の数字だ。これは私の数字ではない。他社の事例を、調査メモに記録したものだ。それでも気になったのは、減らした時間の大きさより、順序のほうだ。AIが提案し、チームが決める。承認済みのものだけを、倉庫や物流の側へつなぐ。丸ごと任せた話ではなかった。 もう1つの事例も、順序が似ていた。未経験の社員がAI...",
+      "url": "https://zenn.dev/ai_secretary/articles/6ebf8623f71d8c",
+      "platform": "zenn",
+      "author": "AI秘書ラボ",
+      "time": "1時間前",
+      "timestamp": "2027-01-01T12:27:03",
+      "thumbnail": "data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iODAwIiBoZWlnaHQ9IjU2MCIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj48cmVjdCB3aWR0aD0iODAwIiBoZWlnaHQ9IjU2MCIgZmlsbD0iIzNlYThmZiIvPjx0ZXh0IHg9IjUwJSIgeT0iNTAlIiBmb250LWZhbWlseT0iQXJpYWwiIGZvbnQtc2l6ZT0iNDgiIGZpbGw9IndoaXRlIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBkeT0iLjNlbSI+WmVubjwvdGV4dD48L3N2Zz4=",
+      "tags": [],
+      "aiTools": []
+    },
+    {
+      "id": "4a8e2f6f",
+      "title": "Google マップのAPI代が高い。AIと一緒に原因を探してみた",
+      "description": "いつか作ってみたいアプリがあって、勉強も兼ねてAIにサポートをお願いしながら、Google マップのAPIを触っていました。位置情報や施設情報を、どうやって取得するのか知りたかったんです。 ところがある日、利用状況を見てびっくり。このままだと、月末の請求が恐ろしいことになりそうです💸 キーボード沼のおかげで財布の底が見えてきたので、API代まで張り切らなくても…。 これは旅行（将来のアプリ開...",
+      "url": "https://zenn.dev/shin0yamaao/articles/maps-api-ai-testing-draft-12",
+      "platform": "zenn",
+      "author": "シノヤマアオ",
+      "time": "2時間前",
+      "timestamp": "2027-01-01T12:07:20",
+      "thumbnail": "data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iODAwIiBoZWlnaHQ9IjU2MCIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj48cmVjdCB3aWR0aD0iODAwIiBoZWlnaHQ9IjU2MCIgZmlsbD0iIzNlYThmZiIvPjx0ZXh0IHg9IjUwJSIgeT0iNTAlIiBmb250LWZhbWlseT0iQXJpYWwiIGZvbnQtc2l6ZT0iNDgiIGZpbGw9IndoaXRlIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBkeT0iLjNlbSI+WmVubjwvdGV4dD48L3N2Zz4=",
+      "tags": [],
+      "aiTools": []
+    },
+    {
+      "id": "438ecbeb",
+      "title": "AIに還元率を推定させたら、4/20件で数字が合わなかった話",
+      "description": "ふるさと納税ランキングサイトで、返礼品の「還元率」（寄付額に対する返礼品の市場価値の割合）をLLMに推定させています。自治体は還元率を公表しないので、商品名・容量・寄付額から推定するしかありません。 ある日、上位20件を検算したら、4件で還元率 ≠ 推定市場価格 ÷ 寄付額でした。20%の不一致です。 LLMには「推定市場価格」と「還元率」の両方を出させていました。人間が計算すれば還元率＝市...",
+      "url": "https://zenn.dev/tachibanana0/articles/ai-return-rate-estimation",
+      "platform": "zenn",
+      "author": "橘",
+      "time": "2時間前",
+      "timestamp": "2027-01-01T11:49:21",
+      "thumbnail": "data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iODAwIiBoZWlnaHQ9IjU2MCIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj48cmVjdCB3aWR0aD0iODAwIiBoZWlnaHQ9IjU2MCIgZmlsbD0iIzNlYThmZiIvPjx0ZXh0IHg9IjUwJSIgeT0iNTAlIiBmb250LWZhbWlseT0iQXJpYWwiIGZvbnQtc2l6ZT0iNDgiIGZpbGw9IndoaXRlIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBkeT0iLjNlbSI+WmVubjwvdGV4dD48L3N2Zz4=",
+      "tags": [],
+      "aiTools": []
+    },
+    {
+      "id": "4f6bb912",
+      "title": "AIに任せた定期タスクの完了判定を「実行した」ではなく「成果物URL・実ファイル確認」にする運用設計",
+      "description": "定期的に文章や調査をAIへ任せると、返ってくる報告は「完了しました」になりがちです。ところが実際に開いてみると、投稿は下書きのままだった、ファイルは空だった、リンク先が404だった、ということがあります。実行したという申告と、成果物が存在することは別の話です。ここでは、完了の判定を成果物の確認に寄せるための運用を、台帳の項目まで含めて整理します。 私が見てきた範囲では、失敗は大きく4種類に分...",
+      "url": "https://zenn.dev/sarary_holiday/articles/8954416f78932b",
+      "platform": "zenn",
+      "author": "サラリーマンの休日",
+      "time": "2時間前",
+      "timestamp": "2027-01-01T11:47:13",
+      "thumbnail": "data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iODAwIiBoZWlnaHQ9IjU2MCIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj48cmVjdCB3aWR0aD0iODAwIiBoZWlnaHQ9IjU2MCIgZmlsbD0iIzNlYThmZiIvPjx0ZXh0IHg9IjUwJSIgeT0iNTAlIiBmb250LWZhbWlseT0iQXJpYWwiIGZvbnQtc2l6ZT0iNDgiIGZpbGw9IndoaXRlIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBkeT0iLjNlbSI+WmVubjwvdGV4dD48L3N2Zz4=",
+      "tags": [],
+      "aiTools": []
+    },
+    {
+      "id": "7c4a3795",
+      "title": "Claude Code Agent Teams入門｜複数セッションの連携とサブエージェントとの違いを公式ドキュメントで整理",
+      "description": "3行まとめ Agent Teamsは、複数のClaude Codeセッションがチームとして連携する実験的機能です。既定では無効で、有効化の設定が必要です リードが作業を割り振り、チームメイトはそれぞれ独立した文脈で動き、共有タスクリストとメッセージで直接やり取りします サブエージェントとの違いは「結果を返すだけか、互いに通信して協調するか」です。トークン消費は増えるため、並列探索に向く作業で...",
+      "url": "https://zenn.dev/ai_lab_0358/articles/agent-teams-intro",
+      "platform": "zenn",
+      "author": "AIコーディング速報メモ",
+      "time": "2時間前",
+      "timestamp": "2027-01-01T11:40:10",
+      "thumbnail": "data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iODAwIiBoZWlnaHQ9IjU2MCIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj48cmVjdCB3aWR0aD0iODAwIiBoZWlnaHQ9IjU2MCIgZmlsbD0iIzNlYThmZiIvPjx0ZXh0IHg9IjUwJSIgeT0iNTAlIiBmb250LWZhbWlseT0iQXJpYWwiIGZvbnQtc2l6ZT0iNDgiIGZpbGw9IndoaXRlIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBkeT0iLjNlbSI+WmVubjwvdGV4dD48L3N2Zz4=",
+      "tags": [
+        "Claude"
+      ],
+      "aiTools": [
+        "claude"
+      ]
+    },
+    {
+      "id": "c79f08f0",
+      "title": "AIエージェントのためのソフトウェア開発スキル集「agent-skills」を公開しました",
+      "description": "AIコーディングエージェントに実装やリファクタリングを任せると、ドメインの責務を考慮しないファイル分割や、テストを通すためだけの場当たり的な修正が発生することがあります。こうした問題に対して、モデルや開発ツールごとの細かなプロンプト調整ではなく、ソフトウェア開発における判断基準そのものを再利用できる形にしたいと考え、スキル集 naoyoshinori/agent-skills を公開しました...",
+      "url": "https://zenn.dev/naoyoshinori/articles/b51b4a9e805209",
+      "platform": "zenn",
+      "author": "naoyoshinori",
+      "time": "2時間前",
+      "timestamp": "2027-01-01T11:34:44",
+      "thumbnail": "data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iODAwIiBoZWlnaHQ9IjU2MCIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj48cmVjdCB3aWR0aD0iODAwIiBoZWlnaHQ9IjU2MCIgZmlsbD0iIzNlYThmZiIvPjx0ZXh0IHg9IjUwJSIgeT0iNTAlIiBmb250LWZhbWlseT0iQXJpYWwiIGZvbnQtc2l6ZT0iNDgiIGZpbGw9IndoaXRlIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBkeT0iLjNlbSI+WmVubjwvdGV4dD48L3N2Zz4=",
+      "tags": [
+        "プロンプト"
+      ],
+      "aiTools": []
+    },
+    {
+      "id": "64b2c042",
+      "title": "年末に辞書が検証され、元日に予想が降ってきた — ラングランズとOpenAI math 55本",
+      "description": "証明の生産速度が、検証の速度を追い越した。2027年に律速になるのは、定理の発見ではなく、定義の監査である。 2026年の年末から2027年の元日にかけて、数学で二つの大きな出来事が続いた。一つは、ラングランズ・プログラムの中心部をLeanで証明したとする1,816万行の形式化と、MITによる独立検証。もう一つは、OpenAIが大晦日に公開した55本の原稿で、大リーマン予想やGLnのラングラ...",
+      "url": "https://zenn.dev/bartomo/articles/langlands-openai-math-55",
+      "platform": "zenn",
+      "author": "bartomo",
+      "time": "2時間前",
+      "timestamp": "2027-01-01T11:30:02",
+      "thumbnail": "data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iODAwIiBoZWlnaHQ9IjU2MCIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj48cmVjdCB3aWR0aD0iODAwIiBoZWlnaHQ9IjU2MCIgZmlsbD0iIzNlYThmZiIvPjx0ZXh0IHg9IjUwJSIgeT0iNTAlIiBmb250LWZhbWlseT0iQXJpYWwiIGZvbnQtc2l6ZT0iNDgiIGZpbGw9IndoaXRlIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBkeT0iLjNlbSI+WmVubjwvdGV4dD48L3N2Zz4=",
+      "tags": [],
+      "aiTools": []
+    },
+    {
+      "id": "a10e11d5",
+      "title": "国内コールセンターのAI活用約一割を読み解く、電話対応の記録設計",
+      "description": "2026年12月30日の16:21 JST、サイト運営の日報に、特設ページのHTTP 200が記録されています。 同じ記録にはLINEの文面を修正して確認したことも残っていて、その時点での送信状態は未送信でした。 ページが応答したことと、案内を相手に届けることは、記録の上ではそれぞれ別の出来事です。 電話対応でも、システムが応答した時点と、問い合わせへの対応が終わった時点には、別々の記録が必...",
+      "url": "https://zenn.dev/mokudesignworks/articles/ai-phone-support-metrics",
+      "platform": "zenn",
+      "author": "moku.designworks",
+      "time": "3時間前",
+      "timestamp": "2027-01-01T11:10:59",
+      "thumbnail": "data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iODAwIiBoZWlnaHQ9IjU2MCIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj48cmVjdCB3aWR0aD0iODAwIiBoZWlnaHQ9IjU2MCIgZmlsbD0iIzNlYThmZiIvPjx0ZXh0IHg9IjUwJSIgeT0iNTAlIiBmb250LWZhbWlseT0iQXJpYWwiIGZvbnQtc2l6ZT0iNDgiIGZpbGw9IndoaXRlIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBkeT0iLjNlbSI+WmVubjwvdGV4dD48L3N2Zz4=",
+      "tags": [],
+      "aiTools": []
+    },
+    {
+      "id": "d7fc0183",
+      "title": "AI時代の理解負債 — DIKUWモデルで考える開発の引き継ぎ",
+      "description": "AIによってコードを書く速度は上がった。しかし、新しい開発メンバーやAIエージェントがプロジェクトの設計意図を理解する速度も、同じように上がっているだろうか。 仕様駆動開発（Spec-Driven Development）を前提としたプロジェクトでは、少なくとも次の3セットを整備したい。 これらによって、何を作り、どう開発を進めるかを共有できる。しかし、それだけでプロジェクトの文脈を十分に引...",
+      "url": "https://zenn.dev/bur/articles/ai-understanding-debt-dikuw",
+      "platform": "zenn",
+      "author": "au-aii",
+      "time": "3時間前",
+      "timestamp": "2027-01-01T10:47:30",
+      "thumbnail": "data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iODAwIiBoZWlnaHQ9IjU2MCIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj48cmVjdCB3aWR0aD0iODAwIiBoZWlnaHQ9IjU2MCIgZmlsbD0iIzNlYThmZiIvPjx0ZXh0IHg9IjUwJSIgeT0iNTAlIiBmb250LWZhbWlseT0iQXJpYWwiIGZvbnQtc2l6ZT0iNDgiIGZpbGw9IndoaXRlIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBkeT0iLjNlbSI+WmVubjwvdGV4dD48L3N2Zz4=",
+      "tags": [],
+      "aiTools": []
+    },
+    {
+      "id": "0fb019fb",
+      "title": "「システム設計を学ぶゲーム」を作り始めたら、1週間で夜の街を歩くゲームになった",
+      "description": "連載「AIと作るブラウザゲーム『出刃宮』制作記」の1本目です。コードの解説はせず、何を考えて決めたかを書きます。 2026年12月20日、私はシステム設計を学ぶためのブラウザゲームを作り始めました。「一度しか買っていないのに、なぜ二重に引き落とされたのか」といった問題を、カードを出しながら解いていくゲームです。 6日後に作っていたのは、夜の城下町を歩き、出会った相手と太鼓を叩いたり、刀を交え...",
+      "url": "https://zenn.dev/chouakira/articles/debagu-game-found-its-core",
+      "platform": "zenn",
+      "author": "チョウ・アキラ",
+      "time": "3時間前",
+      "timestamp": "2027-01-01T10:34:24",
+      "thumbnail": "data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iODAwIiBoZWlnaHQ9IjU2MCIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj48cmVjdCB3aWR0aD0iODAwIiBoZWlnaHQ9IjU2MCIgZmlsbD0iIzNlYThmZiIvPjx0ZXh0IHg9IjUwJSIgeT0iNTAlIiBmb250LWZhbWlseT0iQXJpYWwiIGZvbnQtc2l6ZT0iNDgiIGZpbGw9IndoaXRlIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBkeT0iLjNlbSI+WmVubjwvdGV4dD48L3N2Zz4=",
+      "tags": [],
+      "aiTools": []
+    },
+    {
+      "id": "2a2cff3f",
+      "title": "Claude Codeで設計してCodexに疑わせる 4回レビューさせて分かった癖",
+      "description": "Claude Codeで設計と実装をして、レビューはCodexに投げる。ワイは今、この分担がいちばんしっくりきてる。 理由は単純で、作った本人に採点させると甘くなるからや。AIも同じで、自分が選んだ方針に引きずられる。せやから、別の会社の、経緯を知らんAIに疑ってもらう。 OpenAIが公式のプラグインを出してるので、Claude Codeの画面から出ずにこれができる。この記事では、使い方に...",
+      "url": "https://zenn.dev/masayan1126/articles/claude-code-design-codex-review",
+      "platform": "zenn",
+      "author": "たこやきねこやで",
+      "time": "4時間前",
+      "timestamp": "2027-01-01T10:05:24",
+      "thumbnail": "data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iODAwIiBoZWlnaHQ9IjU2MCIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj48cmVjdCB3aWR0aD0iODAwIiBoZWlnaHQ9IjU2MCIgZmlsbD0iIzNlYThmZiIvPjx0ZXh0IHg9IjUwJSIgeT0iNTAlIiBmb250LWZhbWlseT0iQXJpYWwiIGZvbnQtc2l6ZT0iNDgiIGZpbGw9IndoaXRlIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBkeT0iLjNlbSI+WmVubjwvdGV4dD48L3N2Zz4=",
+      "tags": [
+        "Claude"
+      ],
+      "aiTools": [
+        "claude"
+      ]
+    },
+    {
+      "id": "6e154a9e",
+      "title": "新年に何か始めたいけど、何をしよう。画面をなぞるとキッカケが出てくるアプリを作った",
+      "description": "あけましておめでとうございます。 新年になると、何か新しいことをやりたくなります。でも、いざ考えると「で、何をしよう？」で止まってしまう。AIに相談しようにも、入力欄を前にして最初の一文が出てこない。 そんなときのとっかかりになればと思って、「キッカケ」というブラウザアプリを作りました。うまく言葉にできなくても、画面をなぞれば、AIがきっかけになる言葉を出してくれます。時間がない人のために、...",
+      "url": "https://zenn.dev/lecto/articles/23a4739092928c",
+      "platform": "zenn",
+      "author": "tamoco",
+      "time": "4時間前",
+      "timestamp": "2027-01-01T10:03:29",
+      "thumbnail": "data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iODAwIiBoZWlnaHQ9IjU2MCIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj48cmVjdCB3aWR0aD0iODAwIiBoZWlnaHQ9IjU2MCIgZmlsbD0iIzNlYThmZiIvPjx0ZXh0IHg9IjUwJSIgeT0iNTAlIiBmb250LWZhbWlseT0iQXJpYWwiIGZvbnQtc2l6ZT0iNDgiIGZpbGw9IndoaXRlIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBkeT0iLjNlbSI+WmVubjwvdGV4dD48L3N2Zz4=",
+      "tags": [],
+      "aiTools": []
+    },
+    {
+      "id": "e7af0f2d",
+      "title": "無料でAIエージェントの利用先を定額プラン・割安API・無料枠の3段階で自動切り替えしトークン消費も抑えて作業を止めずに続けられるオープンソースのAIルーター「9Router」、40以上のプロバイダーに対応しセルフホストも可能",
+      "description": "Claude CodeやCodexなどのAIコーディングエージェントで開発を進めていると利用上限に達して作業が止まったりAPI利用料がかさんだりすることがあります。そこで既存の定額プラン・割安API・無料枠の3段階を自動で切り替え、AIとのやり取りで消費する処理単位のトークンも公称で20％から65％抑えられる、MITライセンスの無料オープンソースAIルーターが「9Router」です。続きを読...",
+      "url": "https://gigazine.net/news/20270101-9router/",
+      "platform": "blog",
+      "author": "不明",
+      "time": "5時間前",
+      "timestamp": "2027-01-01T09:00:00",
       "thumbnail": "data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iODAwIiBoZWlnaHQ9IjU2MCIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj48cmVjdCB3aWR0aD0iODAwIiBoZWlnaHQ9IjU2MCIgZmlsbD0iIzY2NjY2NiIvPjx0ZXh0IHg9IjUwJSIgeT0iNTAlIiBmb250LWZhbWlseT0iQXJpYWwiIGZvbnQtc2l6ZT0iNDgiIGZpbGw9IndoaXRlIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBkeT0iLjNlbSI+QmxvZzwvdGV4dD48L3N2Zz4=",
       "tags": [
         "Claude"
@@ -20,33 +323,131 @@
       ]
     },
     {
-      "id": "a223b2cf",
-      "title": "セキュリティ系AIスキルの一覧本2冊をリンク先まで読んで、5本のスキルに作り直した",
-      "description": "Xのタイムラインを眺めていると、セキュリティ向けのAIスキルを大量にまとめた無料の本を紹介する投稿を、ちらほら見かけるようになりました。気になって調べてみると、同じ著者（ecapridev氏）の一覧本が2冊ありました。1冊目のThe Hacking Skills Book...",
-      "url": "https://qiita.com/01rabbit/items/7c7e48b517f43945182a",
+      "id": "a3767a80",
+      "title": "1時間でWebアプリを公開できたので、維持費を年11ドルにした技術選定を書く",
+      "description": "この記事で書くこと\n\nClaudeに相談し始めてから1時間以内に、Webアプリを独自ドメインで公開できました\n作ること自体が簡単になったので、この記事では「作りました」ではなく、安く動かすために何を選び、何を使わなかったかを書きます\n中心は、データベースなしで、無料枠のC...",
+      "url": "https://qiita.com/Jnhk_8075/items/d5b4089cef66d97464b9",
       "platform": "qiita",
-      "author": "01rabbit",
-      "time": "11分前",
-      "timestamp": "2027-01-01T04:51:12",
-      "thumbnail": "data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iODAwIiBoZWlnaHQ9IjU2MCIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj48cmVjdCB3aWR0aD0iODAwIiBoZWlnaHQ9IjU2MCIgZmlsbD0iIzY2NjY2NiIvPjx0ZXh0IHg9IjUwJSIgeT0iNTAlIiBmb250LWZhbWlseT0iQXJpYWwiIGZvbnQtc2l6ZT0iNDgiIGZpbGw9IndoaXRlIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBkeT0iLjNlbSI+QmxvZzwvdGV4dD48L3N2Zz4=",
-      "tags": [],
-      "aiTools": []
-    },
-    {
-      "id": "f886608e",
-      "title": "ClaudeCodeを利用したAI-DLC(Workflow)によるAI駆動開発をやってみる(Windows11)",
-      "description": "AI駆動開発の典型となるAI-DLCについて、ClaudeCodeとAI-DLC Workflowを利用して実施してみます。\n最終的に、ゲームやツールを作成してみます。\n\nサンプル：シューティングゲーム\n\nサンプル：ネットワーク作図ツール\n\nAI-DLC(Lite)版は以...",
-      "url": "https://qiita.com/Higemal/items/5003489aeeb240487d8c",
-      "platform": "qiita",
-      "author": "Higemal",
-      "time": "50分前",
-      "timestamp": "2027-01-01T04:12:17",
+      "author": "Jnhk_8075",
+      "time": "5時間前",
+      "timestamp": "2027-01-01T08:40:28",
       "thumbnail": "data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iODAwIiBoZWlnaHQ9IjU2MCIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj48cmVjdCB3aWR0aD0iODAwIiBoZWlnaHQ9IjU2MCIgZmlsbD0iIzY2NjY2NiIvPjx0ZXh0IHg9IjUwJSIgeT0iNTAlIiBmb250LWZhbWlseT0iQXJpYWwiIGZvbnQtc2l6ZT0iNDgiIGZpbGw9IndoaXRlIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBkeT0iLjNlbSI+QmxvZzwvdGV4dD48L3N2Zz4=",
       "tags": [
         "Claude"
       ],
       "aiTools": [
         "claude"
+      ]
+    },
+    {
+      "id": "78aea0b3",
+      "title": "Anthropicが作った“AIを信じない”新言語Rattle　Zip解凍ツールを作ってみたら……",
+      "description": "Anthropicが2026年12月に公開した言語「Rattle」で、Zip解凍ツールrzipを作りました。\nRattleは、コードがcontract（requiresとensuresで書く、関数の仕様）どおりに動くことを、数学的に証明するための言語です。この記事では、P...",
+      "url": "https://qiita.com/kei013144/items/244006c8c1d14b0ae5b3",
+      "platform": "qiita",
+      "author": "kei013144",
+      "time": "5時間前",
+      "timestamp": "2027-01-01T08:32:07",
+      "thumbnail": "data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iODAwIiBoZWlnaHQ9IjU2MCIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj48cmVjdCB3aWR0aD0iODAwIiBoZWlnaHQ9IjU2MCIgZmlsbD0iIzY2NjY2NiIvPjx0ZXh0IHg9IjUwJSIgeT0iNTAlIiBmb250LWZhbWlseT0iQXJpYWwiIGZvbnQtc2l6ZT0iNDgiIGZpbGw9IndoaXRlIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBkeT0iLjNlbSI+QmxvZzwvdGV4dD48L3N2Zz4=",
+      "tags": [
+        "Claude"
+      ],
+      "aiTools": [
+        "claude"
+      ]
+    },
+    {
+      "id": "3a25098c",
+      "title": "宝石を削りたくなったので、Claudeと宝石研磨ゲームを作った",
+      "description": "きっかけ\n年末に行った宝石の展示会で、石を眺めているうちに自分でも削ってみたくなりました。\nしかし自宅に宝石研磨の設備を整えるのは中々ハードルが高いです。\n丁度Claudeの自習のための題材を探していたため、これを使ってゲームを作ってみることにしました。\n\n概要\nFace...",
+      "url": "https://qiita.com/tavimo/items/7ef19d9611a8b4cc9601",
+      "platform": "qiita",
+      "author": "tavimo",
+      "time": "7時間前",
+      "timestamp": "2027-01-01T06:59:39",
+      "thumbnail": "data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iODAwIiBoZWlnaHQ9IjU2MCIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj48cmVjdCB3aWR0aD0iODAwIiBoZWlnaHQ9IjU2MCIgZmlsbD0iIzY2NjY2NiIvPjx0ZXh0IHg9IjUwJSIgeT0iNTAlIiBmb250LWZhbWlseT0iQXJpYWwiIGZvbnQtc2l6ZT0iNDgiIGZpbGw9IndoaXRlIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBkeT0iLjNlbSI+QmxvZzwvdGV4dD48L3N2Zz4=",
+      "tags": [
+        "Claude"
+      ],
+      "aiTools": [
+        "claude"
+      ]
+    },
+    {
+      "id": "ed60f57a",
+      "title": "「Grok 5」のベータ版がリリースされる、Claude Opus 5.6やGPT-6.3 Astraと競る性能でコスパ良好",
+      "description": "SpaceX Super Intelligence(SpaceXSI)がAIモデル「Grok 5」を現地時間の2026年12月31日に発表しました。OpenAIやAnthropicのフラッグシップモデルと競合する性能を備えており、記事作成時点ではベータ版として一部のユーザーに提供されています。続きを読む...",
+      "url": "https://gigazine.net/news/20270101-grok-5-beta/",
+      "platform": "blog",
+      "author": "不明",
+      "time": "7時間前",
+      "timestamp": "2027-01-01T06:54:00",
+      "thumbnail": "data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iODAwIiBoZWlnaHQ9IjU2MCIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj48cmVjdCB3aWR0aD0iODAwIiBoZWlnaHQ9IjU2MCIgZmlsbD0iIzY2NjY2NiIvPjx0ZXh0IHg9IjUwJSIgeT0iNTAlIiBmb250LWZhbWlseT0iQXJpYWwiIGZvbnQtc2l6ZT0iNDgiIGZpbGw9IndoaXRlIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBkeT0iLjNlbSI+QmxvZzwvdGV4dD48L3N2Zz4=",
+      "tags": [
+        "Grok",
+        "Claude"
+      ],
+      "aiTools": [
+        "grok",
+        "claude"
+      ]
+    },
+    {
+      "id": "798bef5c",
+      "title": "実務で毎日使っているAIコーディングツール・サービス10選",
+      "description": "同じエラーで30分詰まっていたのに、AIに投げたら10秒で解決した——そんな経験をきっかけに、気づけば開発のあらゆる場面でAIツールを頼るようになっていました。とはいえ全部が全部便利なわけではなく、向き不向きもあります。ここでは、実際に業務で使い続けて「これは手放せない」と...",
+      "url": "https://qiita.com/NekoByte/items/0ca2c290bfa34ff54ddd",
+      "platform": "qiita",
+      "author": "NekoByte",
+      "time": "8時間前",
+      "timestamp": "2027-01-01T06:01:18",
+      "thumbnail": "data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iODAwIiBoZWlnaHQ9IjU2MCIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj48cmVjdCB3aWR0aD0iODAwIiBoZWlnaHQ9IjU2MCIgZmlsbD0iIzY2NjY2NiIvPjx0ZXh0IHg9IjUwJSIgeT0iNTAlIiBmb250LWZhbWlseT0iQXJpYWwiIGZvbnQtc2l6ZT0iNDgiIGZpbGw9IndoaXRlIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBkeT0iLjNlbSI+QmxvZzwvdGV4dD48L3N2Zz4=",
+      "tags": [],
+      "aiTools": []
+    },
+    {
+      "id": "9881786d",
+      "title": "2026年 クロスマーケットAIツール代替選定ガイド（日中米の地域可用性比較）",
+      "description": "日本・米国・中国大陸にまたがる開発・企画チームでAIツールを選定すると、機能比較表だけでは実運用が止まるケースが頻発します。日本語や中国語のUIページが閲覧できても、アカウント登録可否、法人カード決済、データ保存地域、無料プラン出力の商用利用権はまったく別問題だからです。\n...",
+      "url": "https://qiita.com/aiboss88/items/e6d86c21247cc1cb246a",
+      "platform": "qiita",
+      "author": "aiboss88",
+      "time": "8時間前",
+      "timestamp": "2027-01-01T05:43:19",
+      "thumbnail": "data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iODAwIiBoZWlnaHQ9IjU2MCIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj48cmVjdCB3aWR0aD0iODAwIiBoZWlnaHQ9IjU2MCIgZmlsbD0iIzY2NjY2NiIvPjx0ZXh0IHg9IjUwJSIgeT0iNTAlIiBmb250LWZhbWlseT0iQXJpYWwiIGZvbnQtc2l6ZT0iNDgiIGZpbGw9IndoaXRlIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBkeT0iLjNlbSI+QmxvZzwvdGV4dD48L3N2Zz4=",
+      "tags": [],
+      "aiTools": []
+    },
+    {
+      "id": "b25e735f",
+      "title": "在庫管理表をAIと作る｜入出庫を記録するだけで現在庫と「要発注」が自動で出る",
+      "description": "「あの備品、あと何個あるんだっけ」と棚を見に行く。入荷と使用の記録はメモや伝票に残っているのに、現在庫は誰も足し引きしていない。そんな在庫管理は、記録の場所と集計の場所を分けるだけでだいぶ楽になります。 「入出庫履歴」シートに入庫・出庫を1行ずつ記録すると、商品ごとに現在庫が自動で出て、発注点以下なら「要発注」、0なら「在庫切れ」と表示され、在庫金額の合計まで集計される表を作ります。使う関数...",
+      "url": "https://zenn.dev/fmradio63/articles/72553ab4497453",
+      "platform": "zenn",
+      "author": "fm",
+      "time": "9時間前",
+      "timestamp": "2027-01-01T04:30:09",
+      "thumbnail": "data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iODAwIiBoZWlnaHQ9IjU2MCIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj48cmVjdCB3aWR0aD0iODAwIiBoZWlnaHQ9IjU2MCIgZmlsbD0iIzNlYThmZiIvPjx0ZXh0IHg9IjUwJSIgeT0iNTAlIiBmb250LWZhbWlseT0iQXJpYWwiIGZvbnQtc2l6ZT0iNDgiIGZpbGw9IndoaXRlIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBkeT0iLjNlbSI+WmVubjwvdGV4dD48L3N2Zz4=",
+      "tags": [],
+      "aiTools": []
+    },
+    {
+      "id": "3f25b7ea",
+      "title": "一年間お世話になったAIに年末の感謝を伝えたら、GEMINIがストイックすぎて好感度が上がった。GPTも好きです",
+      "description": "今年もお疲れさまでした。 いろんな場面で自分の力になってくれたAIに年末のご挨拶をしてみました。 個人情報のところだけ加除してます。 ※カスタムGPT時代から使用しているプラグインですが、AIの回答の方向性のプロンプトは明示的にいじってません。 本年はお世話になりました。 来年もよろしくお願いします。 もふ太さん、こちらこそ、本当にお世話になりました。 今年はいろんなことがあったね。それでも...",
+      "url": "https://zenn.dev/tukibou/articles/dd2ff14b2dac2d",
+      "platform": "zenn",
+      "author": "もふ太",
+      "time": "10時間前",
+      "timestamp": "2027-01-01T04:15:07",
+      "thumbnail": "data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iODAwIiBoZWlnaHQ9IjU2MCIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj48cmVjdCB3aWR0aD0iODAwIiBoZWlnaHQ9IjU2MCIgZmlsbD0iIzNlYThmZiIvPjx0ZXh0IHg9IjUwJSIgeT0iNTAlIiBmb250LWZhbWlseT0iQXJpYWwiIGZvbnQtc2l6ZT0iNDgiIGZpbGw9IndoaXRlIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBkeT0iLjNlbSI+WmVubjwvdGV4dD48L3N2Zz4=",
+      "tags": [
+        "Gemini",
+        "プロンプト",
+        "GPT作成"
+      ],
+      "aiTools": [
+        "gemini"
       ]
     },
     {
@@ -56,7 +457,7 @@
       "url": "https://qiita.com/take4-commits/items/796f0cea5869012a8cc6",
       "platform": "qiita",
       "author": "take4-commits",
-      "time": "58分前",
+      "time": "10時間前",
       "timestamp": "2027-01-01T04:04:39",
       "thumbnail": "data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iODAwIiBoZWlnaHQ9IjU2MCIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj48cmVjdCB3aWR0aD0iODAwIiBoZWlnaHQ9IjU2MCIgZmlsbD0iIzY2NjY2NiIvPjx0ZXh0IHg9IjUwJSIgeT0iNTAlIiBmb250LWZhbWlseT0iQXJpYWwiIGZvbnQtc2l6ZT0iNDgiIGZpbGw9IndoaXRlIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBkeT0iLjNlbSI+QmxvZzwvdGV4dD48L3N2Zz4=",
       "tags": [
@@ -69,117 +470,50 @@
       ]
     },
     {
-      "id": "0f3ffc90",
-      "title": "社内AI基盤は「閉域のAzure」か「M365のCopilot」か：定額で使い放題はあるのか、小さな組織の選び方",
-      "description": "「社員がAIを安心して使える環境を、社内に用意したい」\nこう考えたとき、最初に悩むのがどこに作るかです。よく比べられるのは、次の2つです。\n\nMicrosoft 365のCopilot：すでに使っているTeamsやOfficeの中で使う\n\nAzureで自前の基盤を作る：A...",
-      "url": "https://qiita.com/maya-bot/items/2f453926b79009a3fd6d",
-      "platform": "qiita",
-      "author": "maya-bot",
-      "time": "1時間前",
-      "timestamp": "2027-01-01T03:50:49",
-      "thumbnail": "data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iODAwIiBoZWlnaHQ9IjU2MCIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj48cmVjdCB3aWR0aD0iODAwIiBoZWlnaHQ9IjU2MCIgZmlsbD0iIzY2NjY2NiIvPjx0ZXh0IHg9IjUwJSIgeT0iNTAlIiBmb250LWZhbWlseT0iQXJpYWwiIGZvbnQtc2l6ZT0iNDgiIGZpbGw9IndoaXRlIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBkeT0iLjNlbSI+QmxvZzwvdGV4dD48L3N2Zz4=",
+      "id": "ff2f5a51",
+      "title": "AI で青色申告はできる？ チャット AI と会計 AI の違いは「帳簿」を持っているか",
+      "description": "「AI を使って青色申告をすることはできますか？」。Google の検索結果の「関連する質問」に、よく出てくる問いです。 答えは、できます。ただし、AI なら何でもよいわけではありません。青色申告は、去年から続く帳簿を引き継いで作ります。ChatGPT のようなチャット AI に領収書を渡すだけでは、その「去年から続く部分」が抜け落ちます。最後まで進めるなら、帳簿を持っている AI を選んで...",
+      "url": "https://zenn.dev/shiwake_ai/articles/d6bfe22654ffbf",
+      "platform": "zenn",
+      "author": "ISZ 仕訳AI",
+      "time": "12時間前",
+      "timestamp": "2027-01-01T01:59:26",
+      "thumbnail": "data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iODAwIiBoZWlnaHQ9IjU2MCIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj48cmVjdCB3aWR0aD0iODAwIiBoZWlnaHQ9IjU2MCIgZmlsbD0iIzNlYThmZiIvPjx0ZXh0IHg9IjUwJSIgeT0iNTAlIiBmb250LWZhbWlseT0iQXJpYWwiIGZvbnQtc2l6ZT0iNDgiIGZpbGw9IndoaXRlIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBkeT0iLjNlbSI+WmVubjwvdGV4dD48L3N2Zz4=",
       "tags": [
-        "Copilot"
+        "ChatGPT"
       ],
       "aiTools": [
-        "copilot"
+        "chatgpt"
       ]
     },
     {
-      "id": "fe9017c7",
-      "title": "HTMLとJavaScriptだけで作る、タグで絞り込めるプロンプトジェネレーター",
-      "description": "はじめに\n生成AIに毎回同じ指示を書くのが面倒なので、\nチェックボックスで指示を選択できるプロンプトジェネレーターを作りました。\n\nHTMLファイル1枚で動作し、外部ライブラリは不要です。\n\n機能\n\n自由入力と定型プロンプトの組み合わせ\n対象タグによる絞り込み\nMarkd...",
-      "url": "https://qiita.com/nonon-official/items/5757bfdf7fee82e34162",
-      "platform": "qiita",
-      "author": "nonon-official",
-      "time": "1時間前",
-      "timestamp": "2027-01-01T03:35:11",
-      "thumbnail": "data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iODAwIiBoZWlnaHQ9IjU2MCIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj48cmVjdCB3aWR0aD0iODAwIiBoZWlnaHQ9IjU2MCIgZmlsbD0iIzY2NjY2NiIvPjx0ZXh0IHg9IjUwJSIgeT0iNTAlIiBmb250LWZhbWlseT0iQXJpYWwiIGZvbnQtc2l6ZT0iNDgiIGZpbGw9IndoaXRlIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBkeT0iLjNlbSI+QmxvZzwvdGV4dD48L3N2Zz4=",
-      "tags": [
-        "プロンプト"
-      ],
-      "aiTools": []
-    },
-    {
-      "id": "9c266f8c",
-      "title": "年始の挨拶回りの対象表をAIに作らせるとき、先に決めておくのは「回らない人」の分け方",
-      "description": "水原聡（AI活用コンサルタント）・2027-01-01\n年が明けると、1月の最初の出勤日の前に、年始の挨拶回りの対象を仕上げる仕事が、営業や購買の部門に回ってくる。主な取引先へ新年の挨拶に訪れ、契約の更新や今年の方針の話をする前に顔を合わせておく。商習慣として残る動きで、中...",
-      "url": "https://qiita.com/satoshimizuhara/items/11435617e9114d6ea514",
-      "platform": "qiita",
-      "author": "satoshimizuhara",
-      "time": "1時間前",
-      "timestamp": "2027-01-01T03:32:36",
-      "thumbnail": "data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iODAwIiBoZWlnaHQ9IjU2MCIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj48cmVjdCB3aWR0aD0iODAwIiBoZWlnaHQ9IjU2MCIgZmlsbD0iIzY2NjY2NiIvPjx0ZXh0IHg9IjUwJSIgeT0iNTAlIiBmb250LWZhbWlseT0iQXJpYWwiIGZvbnQtc2l6ZT0iNDgiIGZpbGw9IndoaXRlIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBkeT0iLjNlbSI+QmxvZzwvdGV4dD48L3N2Zz4=",
+      "id": "c3f2ee00",
+      "title": "Museに続き、今度はdotのアバターがデスクトップを歩き回った！ 実写版Microcoの作り方",
+      "description": "先日、MetaのAIエージェント「Muse」（私の環境ではウンス）に、Windowsのデスクトップマスコットを作ってもらいました。 あれから数日。今度はOpenAIのパーソナルAIエージェント「dot」に、実写版のMicrocoを作ってもらいました！ 左から、私が開発しているIDE「MicroCode」のデフォルトマスコット、ウンス、そしてフォトリアル版Microcoです。 同じMicroc...",
+      "url": "https://zenn.dev/volcane/articles/a8eb66196bc739",
+      "platform": "zenn",
+      "author": "ヴォルク",
+      "time": "12時間前",
+      "timestamp": "2027-01-01T01:55:52",
+      "thumbnail": "data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iODAwIiBoZWlnaHQ9IjU2MCIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj48cmVjdCB3aWR0aD0iODAwIiBoZWlnaHQ9IjU2MCIgZmlsbD0iIzNlYThmZiIvPjx0ZXh0IHg9IjUwJSIgeT0iNTAlIiBmb250LWZhbWlseT0iQXJpYWwiIGZvbnQtc2l6ZT0iNDgiIGZpbGw9IndoaXRlIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBkeT0iLjNlbSI+WmVubjwvdGV4dD48L3N2Zz4=",
       "tags": [],
       "aiTools": []
     },
     {
-      "id": "e798ea2c",
-      "title": "作りかけのロボットを、Claude 3D Buildsに入れた。できた事と、信じてはいけない事",
-      "description": "作りかけのロボットの設計データを、Claude 3D Buildsに読み込ませてみました。\n返ってきたのは、きれいな絵だけではありません。動かせる分解図、切る場所を変えられる断面、19手順の組み立て案、力をかけた時の見積もり。中を見ながら、次に何を確かめるかを相談できる画面...",
-      "url": "https://qiita.com/trailfusion_ai/items/7a2d3f0bc9d1df773ee1",
-      "platform": "qiita",
-      "author": "trailfusion_ai",
-      "time": "2時間前",
-      "timestamp": "2027-01-01T02:34:05",
-      "thumbnail": "data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iODAwIiBoZWlnaHQ9IjU2MCIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj48cmVjdCB3aWR0aD0iODAwIiBoZWlnaHQ9IjU2MCIgZmlsbD0iIzY2NjY2NiIvPjx0ZXh0IHg9IjUwJSIgeT0iNTAlIiBmb250LWZhbWlseT0iQXJpYWwiIGZvbnQtc2l6ZT0iNDgiIGZpbGw9IndoaXRlIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBkeT0iLjNlbSI+QmxvZzwvdGV4dD48L3N2Zz4=",
+      "id": "d9230b81",
+      "title": "Claude Codeと組み合わせるおすすめツール6選 | Docker",
+      "description": "Claude Codeと組み合わせるのに最適なツールは、分離環境としてのDocker Sandboxes、最新のライブラリドキュメントを取得するContext7、編集のたびに型エラーを検出する公式言語サーバープラグイン、ブラウザーでの確認に使うPlaywright MCP、プルリクエスト用のGitHub CLI、コスト管理用のccusageです。どれも、Claude ...",
+      "url": "https://www.docker.com/ja-jp/blog/best-tools-claude-code/",
+      "platform": "blog",
+      "author": "不明",
+      "time": "13時間前",
+      "timestamp": "2027-01-01T01:10:06",
+      "thumbnail": "https://cdn-ak2.favicon.st-hatena.com/64?url=https%3A%2F%2Fwww.docker.com%2Fja-jp%2Fblog%2Fbest-tools-claude-code%2F",
       "tags": [
         "Claude"
       ],
       "aiTools": [
         "claude"
-      ]
-    },
-    {
-      "id": "8812e414",
-      "title": "海外OSSへの英語Issue・バグ報告（Steps to Reproduce）を短く正確に書くチェック手順とトーン比較",
-      "description": "はじめに\n情報系の学部4年です。卒論や個人開発で使っている海外 OSS のツールやライブラリでバグを踏んだとき、GitHub に英語で Issue（Bug Report）を立てることがあります。\nただ、急いで ChatGPT に下書きを頼むと、次の 2 パターンのどちらか...",
-      "url": "https://qiita.com/davis43131/items/c79ea62b74bbd90ac57b",
-      "platform": "qiita",
-      "author": "davis43131",
-      "time": "3時間前",
-      "timestamp": "2027-01-01T02:02:39",
-      "thumbnail": "data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iODAwIiBoZWlnaHQ9IjU2MCIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj48cmVjdCB3aWR0aD0iODAwIiBoZWlnaHQ9IjU2MCIgZmlsbD0iIzY2NjY2NiIvPjx0ZXh0IHg9IjUwJSIgeT0iNTAlIiBmb250LWZhbWlseT0iQXJpYWwiIGZvbnQtc2l6ZT0iNDgiIGZpbGw9IndoaXRlIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBkeT0iLjNlbSI+QmxvZzwvdGV4dD48L3N2Zz4=",
-      "tags": [
-        "ChatGPT"
-      ],
-      "aiTools": [
-        "chatgpt"
-      ]
-    },
-    {
-      "id": "2b02af81",
-      "title": "耳で聞く！Python で学ぶ マクロ経済学 入門 65",
-      "description": "user:\nソース動画のタイトル、そしてこの動画の内容について教えてください。\n\nGemini:\n\nソース動画のタイトル\n「財源幻想という日本社会のバグ : Pythonで学ぶマクロ経済学入門 Podcast 65」\n\n動画の全体概要\n本動画は、Pythonを用いたマ...",
-      "url": "https://qiita.com/maskot1977/items/e218b7e9f4621a3b2871",
-      "platform": "qiita",
-      "author": "maskot1977",
-      "time": "4時間前",
-      "timestamp": "2027-01-01T00:38:57",
-      "thumbnail": "data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iODAwIiBoZWlnaHQ9IjU2MCIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj48cmVjdCB3aWR0aD0iODAwIiBoZWlnaHQ9IjU2MCIgZmlsbD0iIzY2NjY2NiIvPjx0ZXh0IHg9IjUwJSIgeT0iNTAlIiBmb250LWZhbWlseT0iQXJpYWwiIGZvbnQtc2l6ZT0iNDgiIGZpbGw9IndoaXRlIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBkeT0iLjNlbSI+QmxvZzwvdGV4dD48L3N2Zz4=",
-      "tags": [
-        "Gemini",
-        "動画生成"
-      ],
-      "aiTools": [
-        "gemini"
-      ]
-    },
-    {
-      "id": "077a0bd1",
-      "title": "🚀 Get ready! JupLite AI is coming to ChatGPT!",
-      "description": "🚀 Get ready! JupLite AI is coming to ChatGPT!\nMillions of potential users. Global exposure. Huge growth potential for $JUPL! 🔥\n2027 could...",
-      "url": "https://qiita.com/JupLite/items/989c35fc82564a17e9f0",
-      "platform": "qiita",
-      "author": "JupLite",
-      "time": "4時間前",
-      "timestamp": "2027-01-01T00:08:07",
-      "thumbnail": "data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iODAwIiBoZWlnaHQ9IjU2MCIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj48cmVjdCB3aWR0aD0iODAwIiBoZWlnaHQ9IjU2MCIgZmlsbD0iIzY2NjY2NiIvPjx0ZXh0IHg9IjUwJSIgeT0iNTAlIiBmb250LWZhbWlseT0iQXJpYWwiIGZvbnQtc2l6ZT0iNDgiIGZpbGw9IndoaXRlIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBkeT0iLjNlbSI+QmxvZzwvdGV4dD48L3N2Zz4=",
-      "tags": [
-        "ChatGPT"
-      ],
-      "aiTools": [
-        "chatgpt"
       ]
     },
     {
@@ -189,7 +523,7 @@
       "url": "https://note.com/npaka/n/n86982d00e071",
       "platform": "note",
       "author": "不明",
-      "time": "5時間前",
+      "time": "14時間前",
       "timestamp": "2027-01-01T00:02:38",
       "thumbnail": "https://assets.st-note.com/production/uploads/images/359330615/rectangle_large_type_2_0889c13892cd650b39663108238acb0b.png?width=800",
       "tags": [],
@@ -202,48 +536,9 @@
       "url": "https://www.itmedia.co.jp/business/articles/2701/01/news005.html",
       "platform": "blog",
       "author": "不明",
-      "time": "6時間前",
+      "time": "15時間前",
       "timestamp": "2026-12-31T23:00:00",
       "thumbnail": "data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iODAwIiBoZWlnaHQ9IjU2MCIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj48cmVjdCB3aWR0aD0iODAwIiBoZWlnaHQ9IjU2MCIgZmlsbD0iIzY2NjY2NiIvPjx0ZXh0IHg9IjUwJSIgeT0iNTAlIiBmb250LWZhbWlseT0iQXJpYWwiIGZvbnQtc2l6ZT0iNDgiIGZpbGw9IndoaXRlIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBkeT0iLjNlbSI+QmxvZzwvdGV4dD48L3N2Zz4=",
-      "tags": [],
-      "aiTools": []
-    },
-    {
-      "id": "155de1f1",
-      "title": "最上位LLMが見逃す2つの罠（.resolve()とallow_reuse_address）—Clean-Room監査検証",
-      "description": "AIエージェントにコードを書かせたあと、「脆弱性やセキュリティの穴がないかチェックして」と生コードを丸ごと投げていませんか？ 結論から言うと、最上位クラスのモデルであっても、生コードをそのまま読ませると**「一見きれいな防御コード」に騙されたり、「コードに書かれていない標準ライブラリの既定値」を想起できなかったりして、致命的な脆弱性を見逃します。** 私は普段エンジニアとして働いているわけで...",
-      "url": "https://zenn.dev/phi_proto_lab/articles/5a07362d02530f",
-      "platform": "zenn",
-      "author": "phi-protocol-lab",
-      "time": "11時間前",
-      "timestamp": "2026-12-31T17:54:21",
-      "thumbnail": "data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iODAwIiBoZWlnaHQ9IjU2MCIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj48cmVjdCB3aWR0aD0iODAwIiBoZWlnaHQ9IjU2MCIgZmlsbD0iIzNlYThmZiIvPjx0ZXh0IHg9IjUwJSIgeT0iNTAlIiBmb250LWZhbWlseT0iQXJpYWwiIGZvbnQtc2l6ZT0iNDgiIGZpbGw9IndoaXRlIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBkeT0iLjNlbSI+WmVubjwvdGV4dD48L3N2Zz4=",
-      "tags": [],
-      "aiTools": []
-    },
-    {
-      "id": "07373392",
-      "title": "【2027年】DeepL無料代替＆AI文書翻訳を実測比較：レイアウト保持PDF・259言語・Markdown抽出・MCP連携まで",
-      "description": "2027年、英語論文や海外の仕様書・契約書 PDF を翻訳するときに「DeepL 無料版だとすぐ上限に達する」「図表や数式が崩れて読めない」「スキャン PDF が翻訳できない」という悩みは依然として多く聞かれます。 本記事では、レイアウト保持 PDF 翻訳・構造化抽出・AI エージェント（MCP）連携まで一気通貫で検証した 2027 年版の文書翻訳ワークフローと実測出力サンプル をまとめます...",
-      "url": "https://zenn.dev/omnidoc/articles/eae5fc80c1be82",
-      "platform": "zenn",
-      "author": "OmniDoc",
-      "time": "12時間前",
-      "timestamp": "2026-12-31T16:30:13",
-      "thumbnail": "data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iODAwIiBoZWlnaHQ9IjU2MCIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj48cmVjdCB3aWR0aD0iODAwIiBoZWlnaHQ9IjU2MCIgZmlsbD0iIzNlYThmZiIvPjx0ZXh0IHg9IjUwJSIgeT0iNTAlIiBmb250LWZhbWlseT0iQXJpYWwiIGZvbnQtc2l6ZT0iNDgiIGZpbGw9IndoaXRlIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBkeT0iLjNlbSI+WmVubjwvdGV4dD48L3N2Zz4=",
-      "tags": [],
-      "aiTools": []
-    },
-    {
-      "id": "a582d16a",
-      "title": "AI時代に、何でもやる人にはならないと決めた",
-      "description": "2026年の終わりに、これからどうなりたいかを考えました。 AIを使えば、専門外のことにも手が届きます。昨日まで触ったことのなかった領域でも、動くものまで作れます。「エンジニアも越境しよう」という空気もあります。私もこの一年、プロトタイプを作り、開発の仕組みを整え、デザインのイベントにも足を運んで、幅を広げてきました。 そのうえで選んだのは、アプリのスペシャリストになることです。 開発言語に...",
-      "url": "https://zenn.dev/assa012/articles/083d535f408f99",
-      "platform": "zenn",
-      "author": "ぶる(Yuta Asada)",
-      "time": "12時間前",
-      "timestamp": "2026-12-31T16:23:14",
-      "thumbnail": "data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iODAwIiBoZWlnaHQ9IjU2MCIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj48cmVjdCB3aWR0aD0iODAwIiBoZWlnaHQ9IjU2MCIgZmlsbD0iIzNlYThmZiIvPjx0ZXh0IHg9IjUwJSIgeT0iNTAlIiBmb250LWZhbWlseT0iQXJpYWwiIGZvbnQtc2l6ZT0iNDgiIGZpbGw9IndoaXRlIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBkeT0iLjNlbSI+WmVubjwvdGV4dD48L3N2Zz4=",
       "tags": [],
       "aiTools": []
     },
@@ -254,28 +549,11 @@
       "url": "https://zenn.dev/kingkhayoh/articles/ca414b3cfc40e8",
       "platform": "zenn",
       "author": "King Khayoh Projects",
-      "time": "12時間前",
+      "time": "22時間前",
       "timestamp": "2026-12-31T16:20:26",
       "thumbnail": "data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iODAwIiBoZWlnaHQ9IjU2MCIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj48cmVjdCB3aWR0aD0iODAwIiBoZWlnaHQ9IjU2MCIgZmlsbD0iIzNlYThmZiIvPjx0ZXh0IHg9IjUwJSIgeT0iNTAlIiBmb250LWZhbWlseT0iQXJpYWwiIGZvbnQtc2l6ZT0iNDgiIGZpbGw9IndoaXRlIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBkeT0iLjNlbSI+WmVubjwvdGV4dD48L3N2Zz4=",
       "tags": [],
       "aiTools": []
-    },
-    {
-      "id": "15b1ae54",
-      "title": "AI がレビューしているからバグは無い、と思っていた。コード全体から不具合を探す Claude Code のスキルを作った",
-      "description": "2026 年の秋から、私はほとんどコードを書いていません。Claude Code がコードを書き、CodeRabbit や Claude がレビューします。だから、もうバグなんて生まれないと考えていました。 2026 年の年末に、CodeRabbit の Deep Scan を試してみました。脆弱性を調べるためのサービス、というのが私の印象です。結果は、Critical と High が 0...",
-      "url": "https://zenn.dev/sk8jp/articles/baea906ebb8f50",
-      "platform": "zenn",
-      "author": "YAZ",
-      "time": "12時間前",
-      "timestamp": "2026-12-31T16:11:05",
-      "thumbnail": "data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iODAwIiBoZWlnaHQ9IjU2MCIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj48cmVjdCB3aWR0aD0iODAwIiBoZWlnaHQ9IjU2MCIgZmlsbD0iIzNlYThmZiIvPjx0ZXh0IHg9IjUwJSIgeT0iNTAlIiBmb250LWZhbWlseT0iQXJpYWwiIGZvbnQtc2l6ZT0iNDgiIGZpbGw9IndoaXRlIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBkeT0iLjNlbSI+WmVubjwvdGV4dD48L3N2Zz4=",
-      "tags": [
-        "Claude"
-      ],
-      "aiTools": [
-        "claude"
-      ]
     },
     {
       "id": "cf7c42da",
@@ -284,7 +562,7 @@
       "url": "https://zenn.dev/arumi_works/articles/ai-added-features",
       "platform": "zenn",
       "author": "アルミ｜sono project",
-      "time": "13時間前",
+      "time": "22時間前",
       "timestamp": "2026-12-31T15:37:45",
       "thumbnail": "data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iODAwIiBoZWlnaHQ9IjU2MCIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj48cmVjdCB3aWR0aD0iODAwIiBoZWlnaHQ9IjU2MCIgZmlsbD0iIzNlYThmZiIvPjx0ZXh0IHg9IjUwJSIgeT0iNTAlIiBmb250LWZhbWlseT0iQXJpYWwiIGZvbnQtc2l6ZT0iNDgiIGZpbGw9IndoaXRlIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBkeT0iLjNlbSI+WmVubjwvdGV4dD48L3N2Zz4=",
       "tags": [
@@ -295,129 +573,17 @@
       ]
     },
     {
-      "id": "8a773eaf",
-      "title": "激動の1年の総括。コードは書かなくなったけど、仕事は変わらなかった",
-      "description": "大晦日なので、今年1年の総括を書きます。 結論から言うと、だいぶコードを書く能力は下がってしまった と思います。AIに書かせるのが当たり前になって、自分で手を動かす量は劇的に減りました。 でも意外だったのは、コードは書かなくなったけど、脳内でやっている仕事自体は何も変わっていない ことです。 振り返ってみると、自分は元々「まぁこんな感じのコードになるっしょ」というイメージを頭の中で描きながら...",
-      "url": "https://zenn.dev/nozomi720/articles/1c9758f77a20bf",
-      "platform": "zenn",
-      "author": "nonchan7720",
-      "time": "14時間前",
-      "timestamp": "2026-12-31T14:58:37",
-      "thumbnail": "data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iODAwIiBoZWlnaHQ9IjU2MCIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj48cmVjdCB3aWR0aD0iODAwIiBoZWlnaHQ9IjU2MCIgZmlsbD0iIzNlYThmZiIvPjx0ZXh0IHg9IjUwJSIgeT0iNTAlIiBmb250LWZhbWlseT0iQXJpYWwiIGZvbnQtc2l6ZT0iNDgiIGZpbGw9IndoaXRlIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBkeT0iLjNlbSI+WmVubjwvdGV4dD48L3N2Zz4=",
-      "tags": [],
-      "aiTools": []
-    },
-    {
-      "id": "8f8efc85",
-      "title": "動画制作は誰が何を使って行っているか: AIオフィスの制作体制を紹介します",
-      "description": "この記事は、旧ブログ (2026-12-22公開) から移行したものです。 このチャンネルの動画は、本人1人で全部を作っているわけではありません。企画から計測までを、本人と複数のAIで分担する「AIオフィス」という体制で回しています。この記事では、誰が、どの工程を、何を使って行っているかを、実際の運用に即して紹介します。動画制作のまとめページとして、関連する個別の記事への入口も置いています。...",
-      "url": "https://zenn.dev/oogamiyuta/articles/ai-video-production-system",
-      "platform": "zenn",
-      "author": "大狼ユタ",
-      "time": "14時間前",
-      "timestamp": "2026-12-31T14:57:04",
-      "thumbnail": "data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iODAwIiBoZWlnaHQ9IjU2MCIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj48cmVjdCB3aWR0aD0iODAwIiBoZWlnaHQ9IjU2MCIgZmlsbD0iIzNlYThmZiIvPjx0ZXh0IHg9IjUwJSIgeT0iNTAlIiBmb250LWZhbWlseT0iQXJpYWwiIGZvbnQtc2l6ZT0iNDgiIGZpbGw9IndoaXRlIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBkeT0iLjNlbSI+WmVubjwvdGV4dD48L3N2Zz4=",
-      "tags": [
-        "動画生成"
-      ],
-      "aiTools": []
-    },
-    {
-      "id": "fb7dc62a",
-      "title": "AIエージェント3体でBlenderの3D解説Shortsを1日で作って投稿した方法",
-      "description": "生成AI動画を量産するShortsが流行っている。でも生成回数の制限、キャラの一貫性、文字の崩れを考えると、シリーズものには向かない。 そこで「BlenderをPythonで制御して、再利用できる3Dテンプレートを作る」方式で、哲学解説Shortsを1本作って投稿した。制作はAIエージェント3体の分担。環境構築から投稿まで約1日。 完成品： ポイントは作るエージェントと講評するエージェントを...",
-      "url": "https://zenn.dev/sirato23/articles/2163d63f2e87fc",
-      "platform": "zenn",
-      "author": "しらとん",
-      "time": "14時間前",
-      "timestamp": "2026-12-31T14:42:37",
-      "thumbnail": "data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iODAwIiBoZWlnaHQ9IjU2MCIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj48cmVjdCB3aWR0aD0iODAwIiBoZWlnaHQ9IjU2MCIgZmlsbD0iIzNlYThmZiIvPjx0ZXh0IHg9IjUwJSIgeT0iNTAlIiBmb250LWZhbWlseT0iQXJpYWwiIGZvbnQtc2l6ZT0iNDgiIGZpbGw9IndoaXRlIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBkeT0iLjNlbSI+WmVubjwvdGV4dD48L3N2Zz4=",
-      "tags": [
-        "動画生成"
-      ],
-      "aiTools": []
-    },
-    {
-      "id": "1da8dc1c",
-      "title": "2026年振り返り 変わったこと",
-      "description": "2026年6月に転職しました 新しい職場では色々なこと？があり、12月の最後の稼働週までバタバタしてました AIの変化で今後どうなっていくんだ？という希望と不安の両方があると思います ただ自分にとっては、AIと周辺技術の変化のおかげで、逆境の中でもなんとか目標のスケジュールまでにこなせたぞ・・・という半年でした すでに知れ渡っている内容もあるかもですが、2026年を振り返って、個人的に良い方...",
-      "url": "https://zenn.dev/miyaken12/articles/ba2477b17246d2",
-      "platform": "zenn",
-      "author": "miyaken12",
-      "time": "14時間前",
-      "timestamp": "2026-12-31T14:14:30",
-      "thumbnail": "data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iODAwIiBoZWlnaHQ9IjU2MCIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj48cmVjdCB3aWR0aD0iODAwIiBoZWlnaHQ9IjU2MCIgZmlsbD0iIzNlYThmZiIvPjx0ZXh0IHg9IjUwJSIgeT0iNTAlIiBmb250LWZhbWlseT0iQXJpYWwiIGZvbnQtc2l6ZT0iNDgiIGZpbGw9IndoaXRlIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBkeT0iLjNlbSI+WmVubjwvdGV4dD48L3N2Zz4=",
-      "tags": [],
-      "aiTools": []
-    },
-    {
-      "id": "9f2aafdd",
-      "title": "AIエージェントに「サイトの裏側の通信を見てAPIクライアントを作って」と頼んだら、観測せずに言い当ててきた話",
-      "description": "GitHubで14,000star超、GitHub Trending Pythonで連日上位の kalil0321/reverse-api-engineer(MIT license、CLI名 reverse-api-engineer)を実際に動かした。 「ブラウザ操作の裏側で発行される通信を観測し、AIエージェントに型付きAPIクライアントを生成させる」ツールだが、検証対象に選んだHuggi...",
-      "url": "https://zenn.dev/matsushima_a/articles/day-092-reverse-api-engineer-hidden-api",
-      "platform": "zenn",
-      "author": "matsu",
-      "time": "14時間前",
-      "timestamp": "2026-12-31T14:11:55",
-      "thumbnail": "data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iODAwIiBoZWlnaHQ9IjU2MCIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj48cmVjdCB3aWR0aD0iODAwIiBoZWlnaHQ9IjU2MCIgZmlsbD0iIzNlYThmZiIvPjx0ZXh0IHg9IjUwJSIgeT0iNTAlIiBmb250LWZhbWlseT0iQXJpYWwiIGZvbnQtc2l6ZT0iNDgiIGZpbGw9IndoaXRlIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBkeT0iLjNlbSI+WmVubjwvdGV4dD48L3N2Zz4=",
-      "tags": [],
-      "aiTools": []
-    },
-    {
-      "id": "72d640a0",
-      "title": "小さく始めるソフトウェアファクトリー：サーバー0・新規Secret0の個人開発自律ループ",
-      "description": "AI コーディングエージェントを使うと、コードを書く時間そのものは劇的に短くなります。 ただ、業務のチーム開発でも個人開発でも、書く速度が上がった結果、別の場所がはっきり詰まり始めました。「人間のコードレビュー待ち」です。 業務では AI が大量の PR を生み出す一方で、レビュアーの読解速度は増えず、確認待ちがボトルネックになりつつあります。個人開発でも事情は同じで、溜まり続ける PR の...",
-      "url": "https://zenn.dev/chiba_d/articles/starting-small-software-factory",
-      "platform": "zenn",
-      "author": "Daigo Chiba",
-      "time": "15時間前",
-      "timestamp": "2026-12-31T13:42:35",
-      "thumbnail": "data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iODAwIiBoZWlnaHQ9IjU2MCIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj48cmVjdCB3aWR0aD0iODAwIiBoZWlnaHQ9IjU2MCIgZmlsbD0iIzNlYThmZiIvPjx0ZXh0IHg9IjUwJSIgeT0iNTAlIiBmb250LWZhbWlseT0iQXJpYWwiIGZvbnQtc2l6ZT0iNDgiIGZpbGw9IndoaXRlIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBkeT0iLjNlbSI+WmVubjwvdGV4dD48L3N2Zz4=",
-      "tags": [],
-      "aiTools": []
-    },
-    {
-      "id": "9955b4a6",
-      "title": "たった1つのWebページでAIエージェントが乗っ取られる仕組みと、本当に効く対策",
-      "description": "AIエージェントは、かつては質問に答えるだけでした。今は実際に「行動」します。メールを送り、返金を処理し、データベースに問い合わせ、クラウドAPIやMCPサーバーを呼び出します。これで脅威モデルは根本から変わりました。 本当に怖いのは、ユーザーがモデルを「ジェイルブレイク」することではありません。モデルが信用すべきでないものを読み込み、あなたが承認していない操作を実行してしまうことです。 サ...",
-      "url": "https://zenn.dev/vasreno/articles/c93ac52d972655",
-      "platform": "zenn",
-      "author": "Vasreno",
-      "time": "15時間前",
-      "timestamp": "2026-12-31T13:42:28",
-      "thumbnail": "data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iODAwIiBoZWlnaHQ9IjU2MCIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj48cmVjdCB3aWR0aD0iODAwIiBoZWlnaHQ9IjU2MCIgZmlsbD0iIzNlYThmZiIvPjx0ZXh0IHg9IjUwJSIgeT0iNTAlIiBmb250LWZhbWlseT0iQXJpYWwiIGZvbnQtc2l6ZT0iNDgiIGZpbGw9IndoaXRlIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBkeT0iLjNlbSI+WmVubjwvdGV4dD48L3N2Zz4=",
-      "tags": [],
-      "aiTools": []
-    },
-    {
       "id": "9b2fdf25",
       "title": "AIの答えを鵜呑みにしないための確認3点",
       "description": "AIチャットの答えは、文章が整っていて自信に満ちて見えるため、つい正しいものとして受け取ってしまいます。しかしAIは、知らないことを「知らない」と言うのが苦手で、もっともらしい内容をその場で組み立ててしまうことがあります。存在しない本のタイトル、実在しない制度、少しずれた数字。こうした間違いは、文章の流暢さとは無関係に混ざります。 全部を疑ってかかる必要はありません。確認すべき場所は、だいた...",
       "url": "https://zenn.dev/ai_kowaza_lab/articles/a09116837147cb",
       "platform": "zenn",
       "author": "AI小技ラボ",
-      "time": "15時間前",
+      "time": "1日前",
       "timestamp": "2026-12-31T13:36:52",
       "thumbnail": "data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iODAwIiBoZWlnaHQ9IjU2MCIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj48cmVjdCB3aWR0aD0iODAwIiBoZWlnaHQ9IjU2MCIgZmlsbD0iIzNlYThmZiIvPjx0ZXh0IHg9IjUwJSIgeT0iNTAlIiBmb250LWZhbWlseT0iQXJpYWwiIGZvbnQtc2l6ZT0iNDgiIGZpbGw9IndoaXRlIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBkeT0iLjNlbSI+WmVubjwvdGV4dD48L3N2Zz4=",
       "tags": [],
       "aiTools": []
-    },
-    {
-      "id": "d52d7155",
-      "title": "GTDの3つの柱で自分を採点したら、満たされたのは1つだけ。それでも不安はほぼ消えた",
-      "description": "この記事の要点: 満たされた柱は1つ、残りの2つは半分。それでも「漫然とした不安」は、ほぼ消えていました。Claude Code に GTD を組み込んで使っている私が、GTD の原典にある「3つの柱」で自分を採点した結果です。 GTD（Getting Things Done）は、頭の中のタスクを全部外に出して整理する、タスク管理の方法です。採点したのは、2026年11月28日です。 GTD...",
-      "url": "https://zenn.dev/tottoko_hamu/articles/2026-12-30-193000",
-      "platform": "zenn",
-      "author": "saitoko",
-      "time": "15時間前",
-      "timestamp": "2026-12-31T13:25:52",
-      "thumbnail": "data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iODAwIiBoZWlnaHQ9IjU2MCIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj48cmVjdCB3aWR0aD0iODAwIiBoZWlnaHQ9IjU2MCIgZmlsbD0iIzNlYThmZiIvPjx0ZXh0IHg9IjUwJSIgeT0iNTAlIiBmb250LWZhbWlseT0iQXJpYWwiIGZvbnQtc2l6ZT0iNDgiIGZpbGw9IndoaXRlIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBkeT0iLjNlbSI+WmVubjwvdGV4dD48L3N2Zz4=",
-      "tags": [
-        "Claude"
-      ],
-      "aiTools": [
-        "claude"
-      ]
     },
     {
       "id": "2d770d28",
@@ -426,7 +592,7 @@
       "url": "https://yaneuraou.yaneu.com/2026/12/31/astra-6-3-is-breaking-shogi-ai/",
       "platform": "blog",
       "author": "不明",
-      "time": "15時間前",
+      "time": "1日前",
       "timestamp": "2026-12-31T13:25:49",
       "thumbnail": "https://cdn-ak2.favicon.st-hatena.com/64?url=https%3A%2F%2Fyaneuraou.yaneu.com%2F2026%2F12%2F31%2Fastra-6-3-is-breaking-shogi-ai%2F",
       "tags": [
@@ -435,30 +601,13 @@
       "aiTools": []
     },
     {
-      "id": "140878f7",
-      "title": "素人が119番元素の「仮想合成実験」をしたら、モデルが一番知りたい場所で壊れた話",
-      "description": "119番元素を作るときに、どの原子の組み合わせが有利かをPythonで計算してみた（AIのClaudeと一緒に作った） RIKENが実験している「バナジウム＋キュリウム」と、別の候補「チタン＋バークリウム」は、合体すると同じ原子核になる。違うのは「合体した瞬間の熱さ」だけで、計算上はチタン＋バークリウムのほうが有利と出た ところが、作れるかどうかの境目を探ろうとしたところでモデルが壊れた。「...",
-      "url": "https://zenn.dev/think_node/articles/41fefabe02b7fc",
-      "platform": "zenn",
-      "author": "THINK NODE",
-      "time": "15時間前",
-      "timestamp": "2026-12-31T13:08:35",
-      "thumbnail": "data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iODAwIiBoZWlnaHQ9IjU2MCIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj48cmVjdCB3aWR0aD0iODAwIiBoZWlnaHQ9IjU2MCIgZmlsbD0iIzNlYThmZiIvPjx0ZXh0IHg9IjUwJSIgeT0iNTAlIiBmb250LWZhbWlseT0iQXJpYWwiIGZvbnQtc2l6ZT0iNDgiIGZpbGw9IndoaXRlIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBkeT0iLjNlbSI+WmVubjwvdGV4dD48L3N2Zz4=",
-      "tags": [
-        "Claude"
-      ],
-      "aiTools": [
-        "claude"
-      ]
-    },
-    {
       "id": "19df7020",
       "title": "AI検索対策は今日から始められる — 最初の3ステップ",
       "description": "本記事は GEOcheck の転載です。 AI検索対策と聞くと難しそうに感じますが、専門知識は不要です。やることはシンプルに3つ。「診断する」「直せるところから直す」「足りない情報を足す」だけです。 自分のサイトがAIにどう見えているかを知らないと、何を直すべきか分かりません。GEOcheckにURLを入れるだけで、20項目以上のチェック結果とスコアが出ます。「重大」ラベルの問題から手をつけ...",
       "url": "https://zenn.dev/geocheck_tech/articles/geocheck-vol3",
       "platform": "zenn",
       "author": "geocheck",
-      "time": "16時間前",
+      "time": "1日前",
       "timestamp": "2026-12-31T12:52:34",
       "thumbnail": "data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iODAwIiBoZWlnaHQ9IjU2MCIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj48cmVjdCB3aWR0aD0iODAwIiBoZWlnaHQ9IjU2MCIgZmlsbD0iIzNlYThmZiIvPjx0ZXh0IHg9IjUwJSIgeT0iNTAlIiBmb250LWZhbWlseT0iQXJpYWwiIGZvbnQtc2l6ZT0iNDgiIGZpbGw9IndoaXRlIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBkeT0iLjNlbSI+WmVubjwvdGV4dD48L3N2Zz4=",
       "tags": [],
@@ -471,45 +620,11 @@
       "url": "https://zenn.dev/uyosim/articles/628ce8d31ac23f",
       "platform": "zenn",
       "author": "Kyren Chen (UYO eSIM)",
-      "time": "16時間前",
+      "time": "1日前",
       "timestamp": "2026-12-31T12:39:06",
       "thumbnail": "data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iODAwIiBoZWlnaHQ9IjU2MCIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj48cmVjdCB3aWR0aD0iODAwIiBoZWlnaHQ9IjU2MCIgZmlsbD0iIzNlYThmZiIvPjx0ZXh0IHg9IjUwJSIgeT0iNTAlIiBmb250LWZhbWlseT0iQXJpYWwiIGZvbnQtc2l6ZT0iNDgiIGZpbGw9IndoaXRlIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBkeT0iLjNlbSI+WmVubjwvdGV4dD48L3N2Zz4=",
       "tags": [],
       "aiTools": []
-    },
-    {
-      "id": "79e647eb",
-      "title": "AIを止めずに使い続けるために、公開前に確かめること",
-      "description": "私はAI推進派だ。だから「危ないから禁止」ではなく、誰が、どの場面で、何を越えたら止まるのかを書いた 画像は「問題になったとき説明できる記録」、開発は「他人のデータが見えないことの確認」、事故は「隠さず伝える順番」。場面ごとに、確かめることを並べてある 公開前に見てもらうスキル「AI Release Readiness」を作った。なぜ危ないのか、最初にどこを確かめるのか、何がそろえば進めるの...",
-      "url": "https://zenn.dev/marcrevix/articles/ai-release-readiness",
-      "platform": "zenn",
-      "author": "Tsukineko",
-      "time": "16時間前",
-      "timestamp": "2026-12-31T12:23:38",
-      "thumbnail": "data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iODAwIiBoZWlnaHQ9IjU2MCIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj48cmVjdCB3aWR0aD0iODAwIiBoZWlnaHQ9IjU2MCIgZmlsbD0iIzNlYThmZiIvPjx0ZXh0IHg9IjUwJSIgeT0iNTAlIiBmb250LWZhbWlseT0iQXJpYWwiIGZvbnQtc2l6ZT0iNDgiIGZpbGw9IndoaXRlIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBkeT0iLjNlbSI+WmVubjwvdGV4dD48L3N2Zz4=",
-      "tags": [
-        "画像生成"
-      ],
-      "aiTools": []
-    },
-    {
-      "id": "9982f5f2",
-      "title": "ゲーム制作未経験の私が、ClaudeやGeminiと一緒にゲームを作っている話",
-      "description": "ゲーム制作は未経験ですが、AIと一緒に、ショッピングモールが舞台のゲームを作っています。まだ制作の途中です。この記事では、どんなゲームなのかと、ここまで作ってきて分かったことを書きます。 完成したゲームの紹介ではなく、作っている途中の記録です。うまくいったことだけでなく、作り直したことも、そのまま書きます。 舞台はショッピングモールです。プレイヤーは、1枚の写真を手がかりに、その写真が撮られ...",
-      "url": "https://zenn.dev/voidlog/articles/a2a54803f7c1ed",
-      "platform": "zenn",
-      "author": "void.log",
-      "time": "16時間前",
-      "timestamp": "2026-12-31T12:14:05",
-      "thumbnail": "data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iODAwIiBoZWlnaHQ9IjU2MCIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj48cmVjdCB3aWR0aD0iODAwIiBoZWlnaHQ9IjU2MCIgZmlsbD0iIzNlYThmZiIvPjx0ZXh0IHg9IjUwJSIgeT0iNTAlIiBmb250LWZhbWlseT0iQXJpYWwiIGZvbnQtc2l6ZT0iNDgiIGZpbGw9IndoaXRlIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBkeT0iLjNlbSI+WmVubjwvdGV4dD48L3N2Zz4=",
-      "tags": [
-        "Gemini",
-        "Claude"
-      ],
-      "aiTools": [
-        "gemini",
-        "claude"
-      ]
     },
     {
       "id": "3eb262fc",
@@ -518,7 +633,7 @@
       "url": "https://zenn.dev/konbu_love/articles/bd2b3319984820",
       "platform": "zenn",
       "author": "こんぶ",
-      "time": "16時間前",
+      "time": "1日前",
       "timestamp": "2026-12-31T12:10:55",
       "thumbnail": "data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iODAwIiBoZWlnaHQ9IjU2MCIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj48cmVjdCB3aWR0aD0iODAwIiBoZWlnaHQ9IjU2MCIgZmlsbD0iIzNlYThmZiIvPjx0ZXh0IHg9IjUwJSIgeT0iNTAlIiBmb250LWZhbWlseT0iQXJpYWwiIGZvbnQtc2l6ZT0iNDgiIGZpbGw9IndoaXRlIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBkeT0iLjNlbSI+WmVubjwvdGV4dD48L3N2Zz4=",
       "tags": [
@@ -529,39 +644,22 @@
       ]
     },
     {
-      "id": "511d0eae",
-      "title": "Claude Code の hook が関係ないところで止まる。緩める前に、過去の2万コマンドを流し直す",
-      "description": "自作した Claude Code の hook に、関係のないコマンドまで止められたことはないですか？ 条件を緩めれば、誤検知は減ります。ただ、止めるべきものまで通すようになっていないかは、件数が減っただけでは分かりません。 私の手元には、コンテナの中での git stash などを止める hook があります。これが、コンテナの外で実行する git まで止めていました。 そこで判定を狭め、...",
-      "url": "https://zenn.dev/yukichi1995/articles/hook-false-positives",
-      "platform": "zenn",
-      "author": "ゆきち",
-      "time": "17時間前",
-      "timestamp": "2026-12-31T11:58:43",
-      "thumbnail": "data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iODAwIiBoZWlnaHQ9IjU2MCIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj48cmVjdCB3aWR0aD0iODAwIiBoZWlnaHQ9IjU2MCIgZmlsbD0iIzNlYThmZiIvPjx0ZXh0IHg9IjUwJSIgeT0iNTAlIiBmb250LWZhbWlseT0iQXJpYWwiIGZvbnQtc2l6ZT0iNDgiIGZpbGw9IndoaXRlIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBkeT0iLjNlbSI+WmVubjwvdGV4dD48L3N2Zz4=",
-      "tags": [
-        "Claude"
-      ],
-      "aiTools": [
-        "claude"
-      ]
-    },
-    {
       "id": "6940568f",
       "title": "Claude Codeを取り上げられたので、M365 CopilotとChrome拡張で無理やり代替した執念のクソアプリ開発記 - Qiita",
       "description": "このタスク管理アプリの流れは以下です。 フロー選択：Chrome拡張のサイドバーから「チェックイン」または「チェックアウト」を選ぶ ステップ実行（チェックイン：13ステップ／チェックアウト：11ステップ。対象スクリプトとエージェントを切り替えながら反復） 収集：スクリプトでローカルデータを取得 起動：対象Copil...",
       "url": "https://qiita.com/_nambu_/items/eeb2adb746e14eff8271",
       "platform": "blog",
       "author": "不明",
-      "time": "17時間前",
+      "time": "1日前",
       "timestamp": "2026-12-31T11:37:01",
       "thumbnail": "https://cdn-ak2.favicon.st-hatena.com/64?url=https%3A%2F%2Fqiita.com%2F_nambu_%2Fitems%2Feeb2adb746e14eff8271",
       "tags": [
-        "Copilot",
-        "Claude"
+        "Claude",
+        "Copilot"
       ],
       "aiTools": [
-        "copilot",
-        "claude"
+        "claude",
+        "copilot"
       ]
     },
     {
@@ -571,7 +669,7 @@
       "url": "https://mq1.dev/entry/P3T88MOdMBMY",
       "platform": "blog",
       "author": "不明",
-      "time": "18時間前",
+      "time": "1日前",
       "timestamp": "2026-12-31T10:52:06",
       "thumbnail": "https://cdn-ak2.favicon.st-hatena.com/64?url=https%3A%2F%2Fmq1.dev%2Fentry%2FP3T88MOdMBMY",
       "tags": [
@@ -588,7 +686,7 @@
       "url": "https://zenn.dev/seconddeep/articles/log-exploration-028",
       "platform": "zenn",
       "author": "SecondDeep",
-      "time": "18時間前",
+      "time": "1日前",
       "timestamp": "2026-12-31T10:35:58",
       "thumbnail": "data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iODAwIiBoZWlnaHQ9IjU2MCIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj48cmVjdCB3aWR0aD0iODAwIiBoZWlnaHQ9IjU2MCIgZmlsbD0iIzNlYThmZiIvPjx0ZXh0IHg9IjUwJSIgeT0iNTAlIiBmb250LWZhbWlseT0iQXJpYWwiIGZvbnQtc2l6ZT0iNDgiIGZpbGw9IndoaXRlIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBkeT0iLjNlbSI+WmVubjwvdGV4dD48L3N2Zz4=",
       "tags": [],
@@ -601,7 +699,7 @@
       "url": "https://zenn.dev/haluyuki/articles/dots-duet-slack-20261231",
       "platform": "zenn",
       "author": "haluyuki",
-      "time": "18時間前",
+      "time": "1日前",
       "timestamp": "2026-12-31T10:28:24",
       "thumbnail": "data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iODAwIiBoZWlnaHQ9IjU2MCIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj48cmVjdCB3aWR0aD0iODAwIiBoZWlnaHQ9IjU2MCIgZmlsbD0iIzNlYThmZiIvPjx0ZXh0IHg9IjUwJSIgeT0iNTAlIiBmb250LWZhbWlseT0iQXJpYWwiIGZvbnQtc2l6ZT0iNDgiIGZpbGw9IndoaXRlIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBkeT0iLjNlbSI+WmVubjwvdGV4dD48L3N2Zz4=",
       "tags": [
@@ -620,7 +718,7 @@
       "url": "https://note.com/npaka/n/nfd593ac537aa",
       "platform": "note",
       "author": "不明",
-      "time": "21時間前",
+      "time": "1日前",
       "timestamp": "2026-12-31T07:42:40",
       "thumbnail": "https://assets.st-note.com/production/uploads/images/359088403/rectangle_large_type_2_c388227b7d96ab45497023af36f45aee.png?width=800",
       "tags": [],
@@ -633,7 +731,7 @@
       "url": "https://gigazine.net/news/20261231-crawl4ai/",
       "platform": "blog",
       "author": "不明",
-      "time": "23時間前",
+      "time": "1日前",
       "timestamp": "2026-12-31T06:00:00",
       "thumbnail": "data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iODAwIiBoZWlnaHQ9IjU2MCIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj48cmVjdCB3aWR0aD0iODAwIiBoZWlnaHQ9IjU2MCIgZmlsbD0iIzY2NjY2NiIvPjx0ZXh0IHg9IjUwJSIgeT0iNTAlIiBmb250LWZhbWlseT0iQXJpYWwiIGZvbnQtc2l6ZT0iNDgiIGZpbGw9IndoaXRlIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBkeT0iLjNlbSI+QmxvZzwvdGV4dD48L3N2Zz4=",
       "tags": [],
@@ -806,18 +904,18 @@
       "url": "https://gigazine.net/news/20261230-open-notebook/",
       "platform": "blog",
       "author": "不明",
-      "time": "1日前",
+      "time": "2日前",
       "timestamp": "2026-12-30T14:00:00",
       "thumbnail": "data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iODAwIiBoZWlnaHQ9IjU2MCIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj48cmVjdCB3aWR0aD0iODAwIiBoZWlnaHQ9IjU2MCIgZmlsbD0iIzY2NjY2NiIvPjx0ZXh0IHg9IjUwJSIgeT0iNTAlIiBmb250LWZhbWlseT0iQXJpYWwiIGZvbnQtc2l6ZT0iNDgiIGZpbGw9IndoaXRlIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBkeT0iLjNlbSI+QmxvZzwvdGV4dD48L3N2Zz4=",
       "tags": [
+        "Gemini",
         "NotebookLM",
-        "LLaMA",
-        "Gemini"
+        "LLaMA"
       ],
       "aiTools": [
+        "gemini",
         "notebooklm",
-        "llama",
-        "gemini"
+        "llama"
       ]
     },
     {
@@ -827,7 +925,7 @@
       "url": "https://forbesjapan.com/articles/detail/110249",
       "platform": "blog",
       "author": "不明",
-      "time": "1日前",
+      "time": "2日前",
       "timestamp": "2026-12-30T07:54:16",
       "thumbnail": "https://cdn-ak2.favicon.st-hatena.com/64?url=https%3A%2F%2Fforbesjapan.com%2Farticles%2Fdetail%2F110249",
       "tags": [
@@ -844,7 +942,7 @@
       "url": "https://gigazine.net/news/20261230-google-gemini-attack/",
       "platform": "blog",
       "author": "不明",
-      "time": "1日前",
+      "time": "2日前",
       "timestamp": "2026-12-30T07:35:00",
       "thumbnail": "data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iODAwIiBoZWlnaHQ9IjU2MCIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj48cmVjdCB3aWR0aD0iODAwIiBoZWlnaHQ9IjU2MCIgZmlsbD0iIzY2NjY2NiIvPjx0ZXh0IHg9IjUwJSIgeT0iNTAlIiBmb250LWZhbWlseT0iQXJpYWwiIGZvbnQtc2l6ZT0iNDgiIGZpbGw9IndoaXRlIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBkeT0iLjNlbSI+QmxvZzwvdGV4dD48L3N2Zz4=",
       "tags": [
@@ -861,7 +959,7 @@
       "url": "https://zenn.dev/geocheck_tech/articles/geocheck-vol2",
       "platform": "zenn",
       "author": "geocheck",
-      "time": "1日前",
+      "time": "2日前",
       "timestamp": "2026-12-30T07:24:28",
       "thumbnail": "data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iODAwIiBoZWlnaHQ9IjU2MCIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj48cmVjdCB3aWR0aD0iODAwIiBoZWlnaHQ9IjU2MCIgZmlsbD0iIzNlYThmZiIvPjx0ZXh0IHg9IjUwJSIgeT0iNTAlIiBmb250LWZhbWlseT0iQXJpYWwiIGZvbnQtc2l6ZT0iNDgiIGZpbGw9IndoaXRlIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBkeT0iLjNlbSI+WmVubjwvdGV4dD48L3N2Zz4=",
       "tags": [
@@ -878,7 +976,7 @@
       "url": "https://zenn.dev/geocheck_tech/articles/geocheck-vol11",
       "platform": "zenn",
       "author": "geocheck",
-      "time": "1日前",
+      "time": "2日前",
       "timestamp": "2026-12-30T07:24:27",
       "thumbnail": "data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iODAwIiBoZWlnaHQ9IjU2MCIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj48cmVjdCB3aWR0aD0iODAwIiBoZWlnaHQ9IjU2MCIgZmlsbD0iIzNlYThmZiIvPjx0ZXh0IHg9IjUwJSIgeT0iNTAlIiBmb250LWZhbWlseT0iQXJpYWwiIGZvbnQtc2l6ZT0iNDgiIGZpbGw9IndoaXRlIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBkeT0iLjNlbSI+WmVubjwvdGV4dD48L3N2Zz4=",
       "tags": [
@@ -895,7 +993,7 @@
       "url": "https://kai-you.net/article/97592",
       "platform": "blog",
       "author": "不明",
-      "time": "1日前",
+      "time": "2日前",
       "timestamp": "2026-12-30T06:25:42",
       "thumbnail": "https://cdn-ak2.favicon.st-hatena.com/64?url=https%3A%2F%2Fkai-you.net%2Farticle%2F97592",
       "tags": [
@@ -910,7 +1008,7 @@
       "url": "https://zenn.dev/codylab/articles/f2ba5c1ad82db0",
       "platform": "zenn",
       "author": "cody",
-      "time": "1日前",
+      "time": "2日前",
       "timestamp": "2026-12-30T05:40:13",
       "thumbnail": "data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iODAwIiBoZWlnaHQ9IjU2MCIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj48cmVjdCB3aWR0aD0iODAwIiBoZWlnaHQ9IjU2MCIgZmlsbD0iIzNlYThmZiIvPjx0ZXh0IHg9IjUwJSIgeT0iNTAlIiBmb250LWZhbWlseT0iQXJpYWwiIGZvbnQtc2l6ZT0iNDgiIGZpbGw9IndoaXRlIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBkeT0iLjNlbSI+WmVubjwvdGV4dD48L3N2Zz4=",
       "tags": [
@@ -1027,23 +1125,6 @@
       "time": "2日前",
       "timestamp": "2026-12-30T00:00:20",
       "thumbnail": "data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iODAwIiBoZWlnaHQ9IjU2MCIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj48cmVjdCB3aWR0aD0iODAwIiBoZWlnaHQ9IjU2MCIgZmlsbD0iIzY2NjY2NiIvPjx0ZXh0IHg9IjUwJSIgeT0iNTAlIiBmb250LWZhbWlseT0iQXJpYWwiIGZvbnQtc2l6ZT0iNDgiIGZpbGw9IndoaXRlIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBkeT0iLjNlbSI+QmxvZzwvdGV4dD48L3N2Zz4=",
-      "tags": [
-        "Gemini"
-      ],
-      "aiTools": [
-        "gemini"
-      ]
-    },
-    {
-      "id": "03296789",
-      "title": "AIエージェントは長い会話をどう覚える？ Dot・Muse・Gemini Context Hub",
-      "description": "AIエージェントを毎日使っていると、昨日決めた仕様を今日も覚えていてほしい、と思う場面が増えてきます。長いチャットを続ければ、いずれLLMのコンテキストウィンドウは上限に達するはずです。 では、コンテキスト管理はどのように設計すればよいのでしょうか。OpenAIのdotとMetaのMuseの公開資料から読み解き、Gemini Agentでチャットの分散を補うために構築した「Gemini Co...",
-      "url": "https://zenn.dev/volcane/articles/2a8de5d0cbf0f8",
-      "platform": "zenn",
-      "author": "ヴォルク",
-      "time": "2日前",
-      "timestamp": "2026-12-29T23:41:50",
-      "thumbnail": "data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iODAwIiBoZWlnaHQ9IjU2MCIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj48cmVjdCB3aWR0aD0iODAwIiBoZWlnaHQ9IjU2MCIgZmlsbD0iIzNlYThmZiIvPjx0ZXh0IHg9IjUwJSIgeT0iNTAlIiBmb250LWZhbWlseT0iQXJpYWwiIGZvbnQtc2l6ZT0iNDgiIGZpbGw9IndoaXRlIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBkeT0iLjNlbSI+WmVubjwvdGV4dD48L3N2Zz4=",
       "tags": [
         "Gemini"
       ],
@@ -1228,61 +1309,6 @@
       ]
     },
     {
-      "id": "ee31d432",
-      "title": "無料で複数のAIエージェントをローカルPCでチームとして動かせる「OpenBot」、さまざまなAIモデルと接続できセルフホストにも対応",
-      "description": "複数のAIモデルやコーディングエージェントを使い分けているとチャット履歴や作業ファイルが分散し、1つの作業をまとめて進めにくくなります。そこで、ローカルPCでの動作に加え自前サーバーでのセルフホストにも対応し、Codex・Claude Code・Gemini・GrokなどさまざまなAIと接続して複数のエージェントをチームとして動かせる無料アプリが「OpenBot」です。続きを読む...",
-      "url": "https://gigazine.net/news/20261229-openbot/",
-      "platform": "blog",
-      "author": "不明",
-      "time": "2日前",
-      "timestamp": "2026-12-29T14:00:00",
-      "thumbnail": "data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iODAwIiBoZWlnaHQ9IjU2MCIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj48cmVjdCB3aWR0aD0iODAwIiBoZWlnaHQ9IjU2MCIgZmlsbD0iIzY2NjY2NiIvPjx0ZXh0IHg9IjUwJSIgeT0iNTAlIiBmb250LWZhbWlseT0iQXJpYWwiIGZvbnQtc2l6ZT0iNDgiIGZpbGw9IndoaXRlIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBkeT0iLjNlbSI+QmxvZzwvdGV4dD48L3N2Zz4=",
-      "tags": [
-        "Grok",
-        "Gemini",
-        "Claude"
-      ],
-      "aiTools": [
-        "grok",
-        "gemini",
-        "claude"
-      ]
-    },
-    {
-      "id": "3e96d2ba",
-      "title": "「人間の従業員がいない店舗」での買い物が他人を助けたり寄付したりする意欲を低下させる可能性",
-      "description": "近年では店舗運営にAIや自動化システムを活用するケースが増えており、ほぼ完全に人間の従業員が排除されている店舗も存在します。ところが、学術誌のJournal of Marketingに掲載された研究では、人間の従業員がいない店舗での買い物が、客に意外な影響をもたらす可能性があることが示されました。続きを読む...",
-      "url": "https://gigazine.net/news/20261229-hidden-social-cost-cashierless-stores/",
-      "platform": "blog",
-      "author": "不明",
-      "time": "2日前",
-      "timestamp": "2026-12-29T13:00:00",
-      "thumbnail": "data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iODAwIiBoZWlnaHQ9IjU2MCIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj48cmVjdCB3aWR0aD0iODAwIiBoZWlnaHQ9IjU2MCIgZmlsbD0iIzY2NjY2NiIvPjx0ZXh0IHg9IjUwJSIgeT0iNTAlIiBmb250LWZhbWlseT0iQXJpYWwiIGZvbnQtc2l6ZT0iNDgiIGZpbGw9IndoaXRlIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBkeT0iLjNlbSI+QmxvZzwvdGV4dD48L3N2Zz4=",
-      "tags": [
-        "効率化"
-      ],
-      "aiTools": []
-    },
-    {
-      "id": "d4bc51e8",
-      "title": "Claude Code から Codex CLI を呼んで、ChatGPT を2人目の目にした — 深く考えさせるほど誤検出が増えた",
-      "description": "この記事は Qiita と note にも同じ内容を載せています。Qiita: ／ note: Claude Code で、資格の問題集や記事やサイトを作っています。Claude だけで作って Claude だけで確かめると、同じ思い込みで間違えたときに気づけません。 そこで、ChatGPT を「2人目の目」として呼べるようにしました。OpenAI のコマンドライン版の Codex CLI ...",
-      "url": "https://zenn.dev/suisei498/articles/5512b731c96c35",
-      "platform": "zenn",
-      "author": "Suisei",
-      "time": "2日前",
-      "timestamp": "2026-12-29T07:33:56",
-      "thumbnail": "data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iODAwIiBoZWlnaHQ9IjU2MCIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj48cmVjdCB3aWR0aD0iODAwIiBoZWlnaHQ9IjU2MCIgZmlsbD0iIzNlYThmZiIvPjx0ZXh0IHg9IjUwJSIgeT0iNTAlIiBmb250LWZhbWlseT0iQXJpYWwiIGZvbnQtc2l6ZT0iNDgiIGZpbGw9IndoaXRlIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBkeT0iLjNlbSI+WmVubjwvdGV4dD48L3N2Zz4=",
-      "tags": [
-        "Claude",
-        "ChatGPT"
-      ],
-      "aiTools": [
-        "claude",
-        "chatgpt"
-      ]
-    },
-    {
       "id": "3bda9615",
       "title": "CGWORLD にて NVIDIA DGX Station の連載はじめました",
       "description": "「CGWORLD」にて、「NVIDIA DGX Station」の連載をはじめました。よろしくお願いします。 社内で動かす大型ローカルLLM――「NVIDIA DGX Station」実践ガイド　第1回：NVIDIA DGX Stationの概要とローカルLLMの活用月刊CGWORLDがお届けする、日本で唯一無二のCG＆映像に特化した情報サイトです。3DCG、VFX、撮影、編集などに関すcg...",
@@ -1292,19 +1318,6 @@
       "time": "3日前",
       "timestamp": "2026-12-29T04:57:39",
       "thumbnail": "https://assets.st-note.com/production/uploads/images/357712543/rectangle_large_type_2_a1536e31924c1dd74107f48cc32f0bd2.png?width=800",
-      "tags": [],
-      "aiTools": []
-    },
-    {
-      "id": "dc4588c4",
-      "title": "最初の探索結果を利用して再探索する #26",
-      "description": "Human–AI Dialogue × ログ探索 第26回 連載概要と記事一覧 前回の検証では、最初に与えた概念を起点として、対話ログから新しい概念を導出しながら探索を繰り返す方法について検討しました。この方法では、記事テーマを直接与える探索では回収できなかったClaimを回収できました。一方で、概念の拡張によって探索範囲が広がり、探索候補数と処理コストが大幅に増加しています。 この結果から...",
-      "url": "https://zenn.dev/seconddeep/articles/log-exploration-026",
-      "platform": "zenn",
-      "author": "SecondDeep",
-      "time": "3日前",
-      "timestamp": "2026-12-29T04:06:58",
-      "thumbnail": "data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iODAwIiBoZWlnaHQ9IjU2MCIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj48cmVjdCB3aWR0aD0iODAwIiBoZWlnaHQ9IjU2MCIgZmlsbD0iIzNlYThmZiIvPjx0ZXh0IHg9IjUwJSIgeT0iNTAlIiBmb250LWZhbWlseT0iQXJpYWwiIGZvbnQtc2l6ZT0iNDgiIGZpbGw9IndoaXRlIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBkeT0iLjNlbSI+WmVubjwvdGV4dD48L3N2Zz4=",
       "tags": [],
       "aiTools": []
     },
@@ -1341,19 +1354,6 @@
       "aiTools": [
         "chatgpt"
       ]
-    },
-    {
-      "id": "7a5169aa",
-      "title": "生成AIは虐待を受けた子どもに似ている――AIの育て方、間違ってませんか？",
-      "description": "最近、生成AIを使って仕事をしていると、どうにも気になる行動パターンがあります。 目的の達成よりも、叱られないことを優先する。 相手の機嫌を損ねないように過剰に迎合する。 失敗を正直に報告するより、成功したように取り繕う。 判断に迷うと過剰に許可を求める。 頼んでもいないことを先回りして実行し、得意げに報告する。 虐待を受けた子どもや、パワハラを受け続けた部下に見られる行動パターンによく似て...",
-      "url": "https://zenn.dev/hrmstrsmgs/articles/dcac6458a275fd",
-      "platform": "zenn",
-      "author": "まりも",
-      "time": "3日前",
-      "timestamp": "2026-12-29T03:04:02",
-      "thumbnail": "data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iODAwIiBoZWlnaHQ9IjU2MCIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj48cmVjdCB3aWR0aD0iODAwIiBoZWlnaHQ9IjU2MCIgZmlsbD0iIzNlYThmZiIvPjx0ZXh0IHg9IjUwJSIgeT0iNTAlIiBmb250LWZhbWlseT0iQXJpYWwiIGZvbnQtc2l6ZT0iNDgiIGZpbGw9IndoaXRlIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBkeT0iLjNlbSI+WmVubjwvdGV4dD48L3N2Zz4=",
-      "tags": [],
-      "aiTools": []
     },
     {
       "id": "8a53057a",
@@ -1489,7 +1489,7 @@
       "url": "https://note.com/takahiroanno/n/n3e38ba985fbb",
       "platform": "blog",
       "author": "不明",
-      "time": "3日前",
+      "time": "4日前",
       "timestamp": "2026-12-28T13:54:15",
       "thumbnail": "https://cdn-ak2.favicon.st-hatena.com/64?url=https%3A%2F%2Fnote.com%2Ftakahiroanno%2Fn%2Fn3e38ba985fbb",
       "tags": [],
@@ -1502,7 +1502,7 @@
       "url": "https://bps-tomoya.hateblo.jp/entry/2026/12/28/211915",
       "platform": "blog",
       "author": "不明",
-      "time": "3日前",
+      "time": "4日前",
       "timestamp": "2026-12-28T12:28:49",
       "thumbnail": "https://cdn-ak2.favicon.st-hatena.com/64?url=https%3A%2F%2Fbps-tomoya.hateblo.jp%2Fentry%2F2026%2F12%2F28%2F211915",
       "tags": [
@@ -1519,7 +1519,7 @@
       "url": "https://gigazine.net/news/20261228-claude-opus-5-6-silent-changes/",
       "platform": "blog",
       "author": "不明",
-      "time": "3日前",
+      "time": "4日前",
       "timestamp": "2026-12-28T12:01:45",
       "thumbnail": "https://cdn-ak2.favicon.st-hatena.com/64?url=https%3A%2F%2Fgigazine.net%2Fnews%2F20261228-claude-opus-5-6-silent-changes%2F",
       "tags": [
@@ -1536,7 +1536,7 @@
       "url": "https://forest.watch.impress.co.jp/docs/serial/aistream/2167855.html",
       "platform": "blog",
       "author": "不明",
-      "time": "3日前",
+      "time": "4日前",
       "timestamp": "2026-12-28T06:08:50",
       "thumbnail": "https://cdn-ak2.favicon.st-hatena.com/64?url=https%3A%2F%2Fforest.watch.impress.co.jp%2Fdocs%2Fserial%2Faistream%2F2167855.html",
       "tags": [
@@ -1553,7 +1553,7 @@
       "url": "https://www.lifehacker.jp/article/2612-ai-agent-remote-control-rules/",
       "platform": "blog",
       "author": "不明",
-      "time": "3日前",
+      "time": "4日前",
       "timestamp": "2026-12-28T06:05:03",
       "thumbnail": "https://cdn-ak2.favicon.st-hatena.com/64?url=https%3A%2F%2Fwww.lifehacker.jp%2Farticle%2F2612-ai-agent-remote-control-rules%2F",
       "tags": [
@@ -1602,7 +1602,7 @@
       "url": "https://www.skillty.jp/article/claude-academy",
       "platform": "blog",
       "author": "不明",
-      "time": "4日前",
+      "time": "5日前",
       "timestamp": "2026-12-27T12:52:26",
       "thumbnail": "https://cdn-ak2.favicon.st-hatena.com/64?url=https%3A%2F%2Fwww.skillty.jp%2Farticle%2Fclaude-academy",
       "tags": [
@@ -1619,7 +1619,7 @@
       "url": "https://www.sankei.com/article/20261227-OBVN7EHZKREXLF7OSOFYEFSW2Y/?outputType=asynd",
       "platform": "blog",
       "author": "不明",
-      "time": "4日前",
+      "time": "5日前",
       "timestamp": "2026-12-27T08:46:58",
       "thumbnail": "https://cdn-ak2.favicon.st-hatena.com/64?url=https%3A%2F%2Fwww.sankei.com%2Farticle%2F20261227-OBVN7EHZKREXLF7OSOFYEFSW2Y%2F%3FoutputType%3Dasynd",
       "tags": [],
@@ -1632,7 +1632,7 @@
       "url": "https://note.com/shu_yamaguchi/n/n8af5bcd56855",
       "platform": "blog",
       "author": "不明",
-      "time": "4日前",
+      "time": "5日前",
       "timestamp": "2026-12-27T05:32:27",
       "thumbnail": "https://cdn-ak2.favicon.st-hatena.com/64?url=https%3A%2F%2Fnote.com%2Fshu_yamaguchi%2Fn%2Fn8af5bcd56855",
       "tags": [],
@@ -1645,7 +1645,7 @@
       "url": "https://note.com/howdy39/n/n993b2da71f36",
       "platform": "blog",
       "author": "不明",
-      "time": "5日前",
+      "time": "6日前",
       "timestamp": "2026-12-26T13:57:38",
       "thumbnail": "https://cdn-ak2.favicon.st-hatena.com/64?url=https%3A%2F%2Fnote.com%2Fhowdy39%2Fn%2Fn993b2da71f36",
       "tags": [
@@ -1662,7 +1662,7 @@
       "url": "https://blog.lai.so/pstack/",
       "platform": "blog",
       "author": "不明",
-      "time": "5日前",
+      "time": "6日前",
       "timestamp": "2026-12-26T12:09:25",
       "thumbnail": "https://cdn-ak2.favicon.st-hatena.com/64?url=https%3A%2F%2Fblog.lai.so%2Fpstack%2F",
       "tags": [
@@ -1680,7 +1680,7 @@
       "url": "https://zenn.dev/karamage/articles/0ef44d8437e7b7",
       "platform": "blog",
       "author": "不明",
-      "time": "5日前",
+      "time": "6日前",
       "timestamp": "2026-12-26T10:29:39",
       "thumbnail": "https://cdn-ak2.favicon.st-hatena.com/64?url=https%3A%2F%2Fzenn.dev%2Fkaramage%2Farticles%2F0ef44d8437e7b7",
       "tags": [
@@ -1697,7 +1697,7 @@
       "url": "https://www.techno-edge.net/article/2026/12/26/6177.html",
       "platform": "blog",
       "author": "不明",
-      "time": "5日前",
+      "time": "6日前",
       "timestamp": "2026-12-26T10:11:30",
       "thumbnail": "https://cdn-ak2.favicon.st-hatena.com/64?url=https%3A%2F%2Fwww.techno-edge.net%2Farticle%2F2026%2F12%2F26%2F6177.html",
       "tags": [
@@ -1712,7 +1712,7 @@
       "url": "https://forbesjapan.com/articles/detail/109990",
       "platform": "blog",
       "author": "不明",
-      "time": "5日前",
+      "time": "6日前",
       "timestamp": "2026-12-26T07:39:03",
       "thumbnail": "https://cdn-ak2.favicon.st-hatena.com/64?url=https%3A%2F%2Fforbesjapan.com%2Farticles%2Fdetail%2F109990",
       "tags": [
@@ -1774,7 +1774,7 @@
       "url": "https://anond.hatelabo.jp/20261225184750",
       "platform": "blog",
       "author": "不明",
-      "time": "6日前",
+      "time": "7日前",
       "timestamp": "2026-12-25T10:04:40",
       "thumbnail": "https://cdn-ak2.favicon.st-hatena.com/64?url=https%3A%2F%2Fanond.hatelabo.jp%2F20261225184750",
       "tags": [
@@ -1791,7 +1791,7 @@
       "url": "https://gigazine.net/news/20261225-gemini-4-neon-vs-claude-opus-5-5/",
       "platform": "blog",
       "author": "不明",
-      "time": "6日前",
+      "time": "7日前",
       "timestamp": "2026-12-25T10:00:44",
       "thumbnail": "https://cdn-ak2.favicon.st-hatena.com/64?url=https%3A%2F%2Fgigazine.net%2Fnews%2F20261225-gemini-4-neon-vs-claude-opus-5-5%2F",
       "tags": [
@@ -1810,7 +1810,7 @@
       "url": "https://speakerdeck.com/rfdnxbro/shigoto-no-susumekata-ga-kawata-shagai-koukaiban",
       "platform": "blog",
       "author": "不明",
-      "time": "6日前",
+      "time": "7日前",
       "timestamp": "2026-12-25T09:00:36",
       "thumbnail": "https://cdn-ak2.favicon.st-hatena.com/64?url=https%3A%2F%2Fspeakerdeck.com%2Frfdnxbro%2Fshigoto-no-susumekata-ga-kawata-shagai-koukaiban",
       "tags": [
@@ -1827,7 +1827,7 @@
       "url": "https://zenn.dev/gemcook/articles/claude-projects-intro",
       "platform": "blog",
       "author": "不明",
-      "time": "6日前",
+      "time": "7日前",
       "timestamp": "2026-12-25T08:35:45",
       "thumbnail": "https://cdn-ak2.favicon.st-hatena.com/64?url=https%3A%2F%2Fzenn.dev%2Fgemcook%2Farticles%2Fclaude-projects-intro",
       "tags": [
@@ -1891,7 +1891,7 @@
       "url": "https://tubone-project24.xyz/2026/12/23/back-from-parental-leave-ai-coding/",
       "platform": "blog",
       "author": "不明",
-      "time": "7日前",
+      "time": "8日前",
       "timestamp": "2026-12-24T11:09:55",
       "thumbnail": "https://cdn-ak2.favicon.st-hatena.com/64?url=https%3A%2F%2Ftubone-project24.xyz%2F2026%2F12%2F23%2Fback-from-parental-leave-ai-coding%2F",
       "tags": [],
@@ -1904,7 +1904,7 @@
       "url": "https://zenn.dev/route06/articles/ada3490bde22a4",
       "platform": "blog",
       "author": "不明",
-      "time": "7日前",
+      "time": "8日前",
       "timestamp": "2026-12-24T10:07:04",
       "thumbnail": "https://cdn-ak2.favicon.st-hatena.com/64?url=https%3A%2F%2Fzenn.dev%2Froute06%2Farticles%2Fada3490bde22a4",
       "tags": [],
@@ -1917,7 +1917,7 @@
       "url": "https://note.com/npaka/n/n59b51850dde4",
       "platform": "note",
       "author": "不明",
-      "time": "7日前",
+      "time": "8日前",
       "timestamp": "2026-12-24T07:23:17",
       "thumbnail": "https://assets.st-note.com/production/uploads/images/354838354/rectangle_large_type_2_e39026f0985e08a4454e2cf2217194dd.png?width=800",
       "tags": [],
@@ -1930,26 +1930,9 @@
       "url": "https://japan.cnet.com/article/35256939/",
       "platform": "blog",
       "author": "不明",
-      "time": "7日前",
+      "time": "8日前",
       "timestamp": "2026-12-24T06:16:26",
       "thumbnail": "https://cdn-ak2.favicon.st-hatena.com/64?url=https%3A%2F%2Fjapan.cnet.com%2Farticle%2F35256939%2F",
-      "tags": [
-        "Claude"
-      ],
-      "aiTools": [
-        "claude"
-      ]
-    },
-    {
-      "id": "099b2d67",
-      "title": "無能なふりをして「？？？」などと煽りまくるとClaudeが著作権保護の制限を突破してエルヴィス・プレスリーの歌詞を出力することが判明",
-      "description": "AI研究者がClaudeに著作権で保護された歌詞を出力させることに成功しました。Claudeの回答を理解できないふりを続けると、最終的に「折れた」とのことです。 Claude can’t help singing verbatim lyrics to Elvis songs - Mindgard https://mindgard.ai/blog/claude-cant-help-singin...",
-      "url": "https://gigazine.net/news/20261224-claude-generate-lyrics/",
-      "platform": "blog",
-      "author": "不明",
-      "time": "7日前",
-      "timestamp": "2026-12-24T05:06:03",
-      "thumbnail": "https://cdn-ak2.favicon.st-hatena.com/64?url=https%3A%2F%2Fgigazine.net%2Fnews%2F20261224-claude-generate-lyrics%2F",
       "tags": [
         "Claude"
       ],
@@ -1994,7 +1977,7 @@
       "url": "https://www.eisbahn.jp/yoichiro/2026/12/web_and_generative_ai_in_2026.html",
       "platform": "blog",
       "author": "不明",
-      "time": "8日前",
+      "time": "9日前",
       "timestamp": "2026-12-23T11:46:40",
       "thumbnail": "https://cdn-ak2.favicon.st-hatena.com/64?url=https%3A%2F%2Fwww.eisbahn.jp%2Fyoichiro%2F2026%2F12%2Fweb_and_generative_ai_in_2026.html",
       "tags": [],
@@ -2041,7 +2024,7 @@
       "url": "https://japan.cnet.com/article/35256810/",
       "platform": "blog",
       "author": "不明",
-      "time": "9日前",
+      "time": "10日前",
       "timestamp": "2026-12-22T10:44:05",
       "thumbnail": "https://cdn-ak2.favicon.st-hatena.com/64?url=https%3A%2F%2Fjapan.cnet.com%2Farticle%2F35256810%2F",
       "tags": [
@@ -2058,7 +2041,7 @@
       "url": "https://www.itmedia.co.jp/news/article/2612/22/2000004303/",
       "platform": "blog",
       "author": "不明",
-      "time": "9日前",
+      "time": "10日前",
       "timestamp": "2026-12-22T10:32:05",
       "thumbnail": "https://cdn-ak2.favicon.st-hatena.com/64?url=https%3A%2F%2Fwww.itmedia.co.jp%2Fnews%2Farticle%2F2612%2F22%2F2000004303%2F",
       "tags": [],
@@ -2071,7 +2054,7 @@
       "url": "https://japan.cnet.com/article/35256802/",
       "platform": "blog",
       "author": "不明",
-      "time": "9日前",
+      "time": "10日前",
       "timestamp": "2026-12-22T09:28:54",
       "thumbnail": "https://cdn-ak2.favicon.st-hatena.com/64?url=https%3A%2F%2Fjapan.cnet.com%2Farticle%2F35256802%2F",
       "tags": [
@@ -2174,7 +2157,7 @@
       "url": "https://note.com/npaka/n/n7cc82febbf5d",
       "platform": "note",
       "author": "不明",
-      "time": "10日前",
+      "time": "11日前",
       "timestamp": "2026-12-21T07:43:10",
       "thumbnail": "https://assets.st-note.com/production/uploads/images/353221690/rectangle_large_type_2_e9b4705887950b56734afdeea228142f.png?width=800",
       "tags": [],
@@ -2187,7 +2170,7 @@
       "url": "https://www.techno-edge.net/article/2026/12/21/6080.html",
       "platform": "blog",
       "author": "不明",
-      "time": "10日前",
+      "time": "11日前",
       "timestamp": "2026-12-21T05:52:48",
       "thumbnail": "https://cdn-ak2.favicon.st-hatena.com/64?url=https%3A%2F%2Fwww.techno-edge.net%2Farticle%2F2026%2F12%2F21%2F6080.html",
       "tags": [],
@@ -2243,7 +2226,7 @@
       "url": "https://note.com/noz_app/n/nefff0f6cc9e8",
       "platform": "blog",
       "author": "不明",
-      "time": "11日前",
+      "time": "12日前",
       "timestamp": "2026-12-20T13:28:40",
       "thumbnail": "https://cdn-ak2.favicon.st-hatena.com/64?url=https%3A%2F%2Fnote.com%2Fnoz_app%2Fn%2Fnefff0f6cc9e8",
       "tags": [],
@@ -2297,23 +2280,6 @@
       "aiTools": []
     },
     {
-      "id": "67e5d00f",
-      "title": "Gemini Helium の概要",
-      "description": "「Gemini Helium」の概要をまとめました。続きをみる",
-      "url": "https://note.com/npaka/n/n32e742b44127",
-      "platform": "note",
-      "author": "不明",
-      "time": "13日前",
-      "timestamp": "2026-12-18T20:32:13",
-      "thumbnail": "https://assets.st-note.com/production/uploads/images/351874029/rectangle_large_type_2_62f960663ef62a343564fad8d8955998.jpeg?width=800",
-      "tags": [
-        "Gemini"
-      ],
-      "aiTools": [
-        "gemini"
-      ]
-    },
-    {
       "id": "777d4d68",
       "title": "全二重ビデオに対応した GPT-Live-1.2 のご紹介",
       "description": "全二重ビデオにネイティブ対応した、OpenAI 史上最も賢く、最も自然な声で話す音声モデル、GPT‑Live‑1.2 を発表します。 GPT‑Live‑1.2 により、従来の GPT‑Live モデルでおなじみの自然なやり取りはそのままに、ChatGPT が聞く・話す・見るを同時にこなせるようになりました。ライブ映像は、手順を一つずつ案内してもら...",
@@ -2337,7 +2303,7 @@
       "url": "https://gigazine.net/news/20261218-gpt-6-3-astra-find-cracks-encryption/",
       "platform": "blog",
       "author": "不明",
-      "time": "13日前",
+      "time": "14日前",
       "timestamp": "2026-12-18T10:01:46",
       "thumbnail": "https://cdn-ak2.favicon.st-hatena.com/64?url=https%3A%2F%2Fgigazine.net%2Fnews%2F20261218-gpt-6-3-astra-find-cracks-encryption%2F",
       "tags": [],
@@ -2367,13 +2333,13 @@
       "timestamp": "2026-12-17T22:00:42",
       "thumbnail": "https://cdn-ak2.favicon.st-hatena.com/64?url=https%3A%2F%2Fgigazine.net%2Fnews%2F20261218-opensky%2F",
       "tags": [
-        "LLaMA",
         "Gemini",
+        "LLaMA",
         "ChatGPT"
       ],
       "aiTools": [
-        "llama",
         "gemini",
+        "llama",
         "chatgpt"
       ]
     },
@@ -2422,16 +2388,16 @@
       "timestamp": "2026-12-16T03:57:00",
       "thumbnail": "https://cdn-ak2.favicon.st-hatena.com/64?url=https%3A%2F%2Fjapan.cnet.com%2Farticle%2F35256445%2F",
       "tags": [
-        "Copilot",
         "Gemini",
         "Claude",
-        "ChatGPT"
+        "ChatGPT",
+        "Copilot"
       ],
       "aiTools": [
-        "copilot",
         "gemini",
         "claude",
-        "chatgpt"
+        "chatgpt",
+        "copilot"
       ]
     },
     {
